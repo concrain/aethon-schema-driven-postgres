@@ -2,6 +2,9 @@ include:
   - project: 'concrain-system/aethon/infra/pipeline/ci-templates'
     ref: main
     file: ci/rules.yml
+  - project: 'concrain-system/aethon/infra/pipeline/ci-templates'
+    ref: main
+    file: ci/version-check.yml
 
 stages:
   - validate
