@@ -1,7 +1,7 @@
-[project]
+[workspace]
 name = "aethon-schema-driven-db"
 channels = ["conda-forge"]
-platforms = ["osx-arm64", "linux-aarch64"]
+platforms = ["osx-arm64", "osx-64", "linux-aarch64", "linux-64"]
 
 [dependencies]
 python = "3.11.*"
@@ -13,7 +13,7 @@ aethon-schema-driven-db = { path = ".", editable = true }
 pytest = ">=8"
 ruff = ">=0.4"
 pyright = ">=1.1"
-testcontainers = { version = ">=4", extras = ["postgresql"] }
+testcontainers = ">=4"
 
 [feature.dev.tasks]
 test = "pytest tests/unit/ -v"
