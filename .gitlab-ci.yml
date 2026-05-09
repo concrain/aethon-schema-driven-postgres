@@ -1,0 +1,34 @@
+include:
+  - project: 'concrain-system/aethon/infra/pipeline/ci-templates'
+    ref: main
+    file: ci/rules.yml
+
+stages:
+  - validate
+  - test
+  - publish
+
+version-check:
+  extends: .version-check-base
+
+unit-test-job:
+  stage: test
+  tags: [self-hosted]
+  extends: .rules-mr-and-main
+  before_script:
+    - export PATH="$HOME/.pixi/bin:$PATH"
+  script:
+    - pixi run -e dev test
+
+publish-package:
+  stage: publish
+  tags: [self-hosted]
+  extends: .rules-tag-only
+  before_script:
+    - export PATH="$HOME/.pixi/bin:$PATH"
+  script:
+    - pixi run -e dev build
+    - pip install twine
+    - TWINE_USERNAME=__token__ TWINE_PASSWORD=${CI_JOB_TOKEN} twine upload
+        --repository-url ${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/pypi
+        dist/*

@@ -1,0 +1,25 @@
+[project]
+name = "aethon-schema-driven-db"
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "linux-aarch64"]
+
+[dependencies]
+python = "3.11.*"
+
+[pypi-dependencies]
+aethon-schema-driven-db = { path = ".", editable = true }
+
+[feature.dev.pypi-dependencies]
+pytest = ">=8"
+ruff = ">=0.4"
+pyright = ">=1.1"
+testcontainers = { version = ">=4", extras = ["postgresql"] }
+
+[feature.dev.tasks]
+test = "pytest tests/unit/ -v"
+lint = "ruff check src/"
+typecheck = "pyright src/"
+build = "pip install hatchling && python -m hatchling build"
+
+[environments]
+dev = { features = ["dev"], solve-group = "default" }
