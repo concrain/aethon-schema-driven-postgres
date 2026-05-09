@@ -32,6 +32,6 @@ publish-package:
   script:
     - pixi run -e dev build
     - pip install twine
-    - TWINE_USERNAME=__token__ TWINE_PASSWORD=${CI_JOB_TOKEN} twine upload
+    - TWINE_USERNAME=gitlab-ci-token TWINE_PASSWORD=${CI_JOB_TOKEN} twine upload
         --repository-url ${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/pypi
         dist/*
