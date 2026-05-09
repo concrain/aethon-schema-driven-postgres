@@ -19,7 +19,7 @@ testcontainers = ">=4"
 test = "pytest tests/unit/ -v"
 lint = "ruff check src/"
 typecheck = "pyright src/"
-build = "pip install hatchling && python -m hatchling build"
+build = "python -m pip install hatchling && python -m hatchling build"
 
 [environments]
 dev = { features = ["dev"], solve-group = "default" }
