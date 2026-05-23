@@ -8,12 +8,11 @@ python = "3.13.*"
 
 [pypi-dependencies]
 aethon-schema-driven-db = { path = ".", editable = true }
-
-[feature.dev.dependencies]
-pip = "*"
+psycopg2-binary = ">=2.9"
 
 [feature.dev.pypi-dependencies]
 pytest = ">=8"
+pytest-asyncio = "*"
 ruff = ">=0.4"
 pyright = ">=1.1"
 testcontainers = ">=4"
