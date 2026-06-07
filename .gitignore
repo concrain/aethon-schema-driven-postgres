@@ -3,3 +3,5 @@ __pycache__/
 dist/
 *.egg-info/
 .pixi/
+.coverage
+.pytest_cache/
