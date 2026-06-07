@@ -1,5 +1,13 @@
 """aethon-schema-driven-postgres: Schema-driven Postgres library (psycopg3)."""
 
+from aethon_schema_driven_postgres.exceptions import (
+    CredentialRefreshError,
+    HealthCheckError,
+    IntrospectionError,
+    MigrationError,
+    PoolCreationError,
+    SchemaPostgresError,
+)
 from aethon_schema_driven_postgres.healthcheck import healthcheck
 from aethon_schema_driven_postgres.migrate import discover_migrations, migrate
 from aethon_schema_driven_postgres.models import (
@@ -15,12 +23,18 @@ from aethon_schema_driven_postgres.pool import close_pool, create_pool
 __version__ = "0.1.0"
 
 __all__ = [
+    "CredentialRefreshError",
+    "HealthCheckError",
     "HealthResult",
+    "IntrospectionError",
+    "MigrationError",
     "MigrationRecord",
     "MigrationReport",
     "MigrationResult",
     "PoolConfig",
+    "PoolCreationError",
     "PoolStatus",
+    "SchemaPostgresError",
     "close_pool",
     "create_pool",
     "discover_migrations",

@@ -40,16 +40,40 @@ class TestExports:
     def test_migration_record_exported(self):
         assert hasattr(pkg, "MigrationRecord")
 
+    def test_schema_postgres_error_exported(self):
+        assert hasattr(pkg, "SchemaPostgresError")
+
+    def test_pool_creation_error_exported(self):
+        assert hasattr(pkg, "PoolCreationError")
+
+    def test_credential_refresh_error_exported(self):
+        assert hasattr(pkg, "CredentialRefreshError")
+
+    def test_migration_error_exported(self):
+        assert hasattr(pkg, "MigrationError")
+
+    def test_introspection_error_exported(self):
+        assert hasattr(pkg, "IntrospectionError")
+
+    def test_healthcheck_error_exported(self):
+        assert hasattr(pkg, "HealthCheckError")
+
     def test_all_contains_expected(self):
         expected = {
-            "PoolConfig",
-            "PoolStatus",
+            "CredentialRefreshError",
+            "HealthCheckError",
             "HealthResult",
+            "IntrospectionError",
+            "MigrationError",
             "MigrationRecord",
             "MigrationReport",
             "MigrationResult",
-            "create_pool",
+            "PoolConfig",
+            "PoolCreationError",
+            "PoolStatus",
+            "SchemaPostgresError",
             "close_pool",
+            "create_pool",
             "discover_migrations",
             "healthcheck",
             "migrate",
