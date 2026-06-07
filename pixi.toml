@@ -1,5 +1,5 @@
 [workspace]
-name = "aethon-schema-driven-db"
+name = "aethon-schema-driven-postgres"
 channels = ["conda-forge"]
 platforms = ["osx-arm64", "osx-64", "linux-aarch64", "linux-64"]
 
@@ -7,19 +7,19 @@ platforms = ["osx-arm64", "osx-64", "linux-aarch64", "linux-64"]
 python = "3.13.*"
 
 [pypi-dependencies]
-aethon-schema-driven-db = { path = ".", editable = true }
-psycopg2-binary = ">=2.9"
+aethon-schema-driven-postgres = { path = ".", editable = true }
+psycopg = { version = ">=3.1", extras = ["binary", "pool"] }
 
 [feature.dev.pypi-dependencies]
 pytest = ">=8"
-pytest-asyncio = "*"
+pytest-cov = "==7.1.0"
 ruff = ">=0.4"
 pyright = ">=1.1"
 testcontainers = ">=4"
 hatchling = ">=1.25"
 
 [feature.dev.tasks]
-test = "pytest tests/unit/ -v"
+test = "pytest tests/ -v --cov=aethon_schema_driven_postgres --cov-report=term-missing --cov-fail-under=90"
 lint = "ruff check src/"
 typecheck = "pyright src/"
 build = "python -m hatchling build"
