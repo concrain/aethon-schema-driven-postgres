@@ -20,19 +20,35 @@ class TestPoolConfig:
         assert "user=u" in info
         assert "password=p" in info
 
-    def test_conninfo_without_password(self):
-        cfg = PoolConfig(host="db", port=5432, dbname="test", user="u")
-        assert "password" not in cfg.conninfo
+    def test_conninfo_includes_sslmode(self):
+        cfg = PoolConfig(host="db", port=5432, dbname="test", user="u", password="p")
+        assert "sslmode=verify-full" in cfg.conninfo
+
+    def test_conninfo_with_tls_paths(self):
+        from pathlib import Path
+        cfg = PoolConfig(
+            host="db", port=5432, dbname="test", user="u", password="p",
+            sslcert=Path("/certs/client.crt"),
+            sslkey=Path("/certs/client.key"),
+            sslrootcert=Path("/certs/ca.crt"),
+        )
+        info = cfg.conninfo
+        assert "sslcert=/certs/client.crt" in info
+        assert "sslkey=/certs/client.key" in info
+        assert "sslrootcert=/certs/ca.crt" in info
 
     def test_defaults(self):
-        cfg = PoolConfig(host="db", port=5432, dbname="test", user="u")
+        cfg = PoolConfig(host="db", port=5432, dbname="test", user="u", password="p")
         assert cfg.min_size == 1
         assert cfg.max_size == 10
         assert cfg.connect_timeout == 5
-        assert cfg.password == ""
+        assert cfg.sslmode == "verify-full"
+        assert cfg.sslcert is None
+        assert cfg.sslkey is None
+        assert cfg.sslrootcert is None
 
     def test_frozen(self):
-        cfg = PoolConfig(host="db", port=5432, dbname="test", user="u")
+        cfg = PoolConfig(host="db", port=5432, dbname="test", user="u", password="p")
         try:
             cfg.host = "other"  # type: ignore[misc]
             raise AssertionError("Should be frozen")
@@ -40,12 +56,12 @@ class TestPoolConfig:
             pass
 
     def test_custom_pool_size(self):
-        cfg = PoolConfig(host="db", port=5432, dbname="test", user="u", min_size=5, max_size=20)
+        cfg = PoolConfig(host="db", port=5432, dbname="test", user="u", password="p", min_size=5, max_size=20)
         assert cfg.min_size == 5
         assert cfg.max_size == 20
 
     def test_connect_timeout_in_conninfo(self):
-        cfg = PoolConfig(host="db", port=5432, dbname="test", user="u", connect_timeout=30)
+        cfg = PoolConfig(host="db", port=5432, dbname="test", user="u", password="p", connect_timeout=30)
         assert "connect_timeout=30" in cfg.conninfo
 
 

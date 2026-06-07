@@ -4,20 +4,29 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from enum import Enum
+from pathlib import Path
 
 
 @dataclass(frozen=True)
 class PoolConfig:
-    """Configuration for a psycopg3 ConnectionPool."""
+    """Configuration for a psycopg3 ConnectionPool.
+
+    Security: ``password`` is required (no passwordless connections).
+    TLS: ``sslmode`` defaults to ``verify-full`` for mTLS.
+    """
 
     host: str
     port: int
     dbname: str
     user: str
-    password: str = ""
+    password: str
     min_size: int = 1
     max_size: int = 10
     connect_timeout: int = 5
+    sslmode: str = "verify-full"
+    sslcert: Path | None = None
+    sslkey: Path | None = None
+    sslrootcert: Path | None = None
 
     @property
     def conninfo(self) -> str:
@@ -27,10 +36,16 @@ class PoolConfig:
             f"port={self.port}",
             f"dbname={self.dbname}",
             f"user={self.user}",
+            f"password={self.password}",
             f"connect_timeout={self.connect_timeout}",
+            f"sslmode={self.sslmode}",
         ]
-        if self.password:
-            parts.append(f"password={self.password}")
+        if self.sslcert:
+            parts.append(f"sslcert={self.sslcert}")
+        if self.sslkey:
+            parts.append(f"sslkey={self.sslkey}")
+        if self.sslrootcert:
+            parts.append(f"sslrootcert={self.sslrootcert}")
         return " ".join(parts)
 
 
