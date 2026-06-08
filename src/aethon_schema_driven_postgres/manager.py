@@ -12,6 +12,7 @@ is injected via credential_provider callable.
 from __future__ import annotations
 
 import logging
+import os
 import threading
 from collections.abc import Callable
 from contextlib import contextmanager
@@ -136,7 +137,7 @@ class VaultRenewer:
 
 
 # Bounded drain timeout (Gap 60)
-_DRAIN_TIMEOUT_S = 30.0
+_DRAIN_TIMEOUT_S = float(os.environ.get("SDP_POOL_DRAIN_TIMEOUT_S", "30.0"))
 
 
 class PoolManager:

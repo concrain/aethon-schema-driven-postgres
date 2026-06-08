@@ -10,6 +10,7 @@ shutdown() cancels timer (if enabled), drains and logs.
 from __future__ import annotations
 
 import logging
+import os
 import time
 from collections.abc import Callable
 from pathlib import Path
@@ -23,10 +24,9 @@ from aethon_schema_driven_postgres.pool import create_pool
 
 logger = logging.getLogger(__name__)
 
-# Backoff defaults
-_MAX_RETRIES = 5
-_BASE_DELAY_S = 1.0
-_MAX_DELAY_S = 30.0
+_MAX_RETRIES = int(os.environ.get("SDP_POOL_MAX_RETRIES", "5"))
+_BASE_DELAY_S = float(os.environ.get("SDP_POOL_BASE_DELAY_S", "1.0"))
+_MAX_DELAY_S = float(os.environ.get("SDP_POOL_MAX_DELAY_S", "30.0"))
 
 
 def startup(

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+import os
 import uuid
 from pathlib import Path
 from typing import Any
@@ -33,7 +34,7 @@ _CHECK_APPLIED = sql.SQL("SELECT 1 FROM {} WHERE filename = %s").format(_TRACKIN
 _RECORD_APPLIED = sql.SQL("INSERT INTO {} (filename) VALUES (%s)").format(_TRACKING_TABLE)
 
 # Redis SETNX lock (Gap 17)
-_LOCK_TTL_S = 300
+_LOCK_TTL_S = int(os.environ.get("SDP_MIGRATE_LOCK_TTL_S", "300"))
 _LOCK_RELEASE_LUA = """
 if redis.call("get", KEYS[1]) == ARGV[1] then
     return redis.call("del", KEYS[1])
