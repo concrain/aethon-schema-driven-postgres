@@ -9,6 +9,7 @@ from aethon_schema_driven_postgres.exceptions import (
     SchemaPostgresError,
 )
 from aethon_schema_driven_postgres.healthcheck import healthcheck
+from aethon_schema_driven_postgres.manager import PoolManager
 from aethon_schema_driven_postgres.migrate import discover_migrations, migrate
 from aethon_schema_driven_postgres.models import (
     HealthResult,
@@ -20,7 +21,7 @@ from aethon_schema_driven_postgres.models import (
 )
 from aethon_schema_driven_postgres.pool import close_pool, create_pool
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 
 __all__ = [
     "CredentialRefreshError",
@@ -33,6 +34,7 @@ __all__ = [
     "MigrationResult",
     "PoolConfig",
     "PoolCreationError",
+    "PoolManager",
     "PoolStatus",
     "SchemaPostgresError",
     "close_pool",

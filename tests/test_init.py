@@ -5,7 +5,7 @@ import aethon_schema_driven_postgres as pkg
 
 class TestExports:
     def test_version(self):
-        assert pkg.__version__ == "0.2.0"
+        assert pkg.__version__ == "0.3.0"
 
     def test_pool_config_exported(self):
         assert hasattr(pkg, "PoolConfig")
@@ -58,6 +58,9 @@ class TestExports:
     def test_healthcheck_error_exported(self):
         assert hasattr(pkg, "HealthCheckError")
 
+    def test_pool_manager_exported(self):
+        assert hasattr(pkg, "PoolManager")
+
     def test_all_contains_expected(self):
         expected = {
             "CredentialRefreshError",
@@ -70,6 +73,7 @@ class TestExports:
             "MigrationResult",
             "PoolConfig",
             "PoolCreationError",
+            "PoolManager",
             "PoolStatus",
             "SchemaPostgresError",
             "close_pool",
