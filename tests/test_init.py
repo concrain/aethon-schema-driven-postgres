@@ -61,6 +61,15 @@ class TestExports:
     def test_pool_manager_exported(self):
         assert hasattr(pkg, "PoolManager")
 
+    def test_startup_exported(self):
+        assert callable(pkg.startup)
+
+    def test_shutdown_exported(self):
+        assert callable(pkg.shutdown)
+
+    def test_schema_driven_table_exported(self):
+        assert hasattr(pkg, "SchemaDrivenTable")
+
     def test_all_contains_expected(self):
         expected = {
             "CredentialRefreshError",
@@ -82,5 +91,7 @@ class TestExports:
             "discover_migrations",
             "healthcheck",
             "migrate",
+            "shutdown",
+            "startup",
         }
         assert expected == set(pkg.__all__)

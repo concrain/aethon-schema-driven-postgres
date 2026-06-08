@@ -9,6 +9,7 @@ python = "3.13.*"
 [pypi-dependencies]
 aethon-schema-driven-postgres = { path = ".", editable = true }
 psycopg = { version = ">=3.1", extras = ["binary", "pool"] }
+redis = ">=5.0"
 
 [feature.dev.pypi-dependencies]
 pytest = ">=8"

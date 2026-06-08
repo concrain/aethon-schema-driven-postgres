@@ -9,6 +9,7 @@ from aethon_schema_driven_postgres.exceptions import (
     SchemaPostgresError,
 )
 from aethon_schema_driven_postgres.healthcheck import healthcheck
+from aethon_schema_driven_postgres.lifecycle import shutdown, startup
 from aethon_schema_driven_postgres.manager import PoolManager
 from aethon_schema_driven_postgres.migrate import discover_migrations, migrate
 from aethon_schema_driven_postgres.models import (
@@ -44,4 +45,6 @@ __all__ = [
     "discover_migrations",
     "healthcheck",
     "migrate",
+    "shutdown",
+    "startup",
 ]
