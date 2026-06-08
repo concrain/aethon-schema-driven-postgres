@@ -75,6 +75,7 @@ class TestExports:
             "PoolCreationError",
             "PoolManager",
             "PoolStatus",
+            "SchemaDrivenTable",
             "SchemaPostgresError",
             "close_pool",
             "create_pool",
