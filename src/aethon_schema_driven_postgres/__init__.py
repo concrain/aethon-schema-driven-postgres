@@ -23,7 +23,7 @@ from aethon_schema_driven_postgres.models import (
 from aethon_schema_driven_postgres.pool import close_pool, create_pool
 from aethon_schema_driven_postgres.table import SchemaDrivenTable
 
-__version__ = "0.3.0"
+__version__ = "1.0.0"
 
 __all__ = [
     "CredentialRefreshError",
