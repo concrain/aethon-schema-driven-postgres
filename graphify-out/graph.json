@@ -1332,7 +1332,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L1",
       "id": "tests_test_manager_py",
-      "community": 17,
+      "community": 15,
       "norm_label": "test_manager.py"
     },
     {
@@ -1341,7 +1341,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L20",
       "id": "tests_test_manager_cfg",
-      "community": 17,
+      "community": 15,
       "norm_label": "_cfg()"
     },
     {
@@ -1350,7 +1350,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L24",
       "id": "tests_test_manager_testrefreshguard",
-      "community": 10,
+      "community": 9,
       "norm_label": "testrefreshguard"
     },
     {
@@ -1359,7 +1359,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L25",
       "id": "tests_test_manager_testrefreshguard_test_initial_generation_zero",
-      "community": 10,
+      "community": 9,
       "norm_label": ".test_initial_generation_zero()"
     },
     {
@@ -1368,7 +1368,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L29",
       "id": "tests_test_manager_testrefreshguard_test_set_pool",
-      "community": 10,
+      "community": 9,
       "norm_label": ".test_set_pool()"
     },
     {
@@ -1377,7 +1377,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L35",
       "id": "tests_test_manager_testrefreshguard_test_try_refresh_increments_generation",
-      "community": 10,
+      "community": 9,
       "norm_label": ".test_try_refresh_increments_generation()"
     },
     {
@@ -1386,7 +1386,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L44",
       "id": "tests_test_manager_testrefreshguard_test_try_refresh_stale_generation_returns_none",
-      "community": 10,
+      "community": 9,
       "norm_label": ".test_try_refresh_stale_generation_returns_none()"
     },
     {
@@ -1395,7 +1395,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L53",
       "id": "tests_test_manager_testrefreshguard_test_callbacks_fire_during_refresh",
-      "community": 10,
+      "community": 9,
       "norm_label": ".test_callbacks_fire_during_refresh()"
     },
     {
@@ -1404,7 +1404,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L60",
       "id": "tests_test_manager_testrefreshguard_test_callback_exception_doesnt_abort",
-      "community": 10,
+      "community": 9,
       "norm_label": ".test_callback_exception_doesnt_abort()"
     },
     {
@@ -1413,7 +1413,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L72",
       "id": "tests_test_manager_testvaultrenewer",
-      "community": 9,
+      "community": 10,
       "norm_label": "testvaultrenewer"
     },
     {
@@ -1422,7 +1422,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L73",
       "id": "tests_test_manager_testvaultrenewer_test_get_new_credentials",
-      "community": 9,
+      "community": 10,
       "norm_label": ".test_get_new_credentials()"
     },
     {
@@ -1431,7 +1431,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L81",
       "id": "tests_test_manager_testvaultrenewer_test_set_lease",
-      "community": 9,
+      "community": 10,
       "norm_label": ".test_set_lease()"
     },
     {
@@ -1440,7 +1440,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L87",
       "id": "tests_test_manager_testvaultrenewer_test_cancel_timer_no_timer",
-      "community": 9,
+      "community": 10,
       "norm_label": ".test_cancel_timer_no_timer()"
     },
     {
@@ -1449,7 +1449,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L91",
       "id": "tests_test_manager_testvaultrenewer_test_timer_fires",
-      "community": 9,
+      "community": 10,
       "norm_label": ".test_timer_fires()"
     },
     {
@@ -1458,7 +1458,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L101",
       "id": "tests_test_manager_testpoolmanager",
-      "community": 16,
+      "community": 17,
       "norm_label": "testpoolmanager"
     },
     {
@@ -1467,7 +1467,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L103",
       "id": "tests_test_manager_test_simple_construction",
-      "community": 16,
+      "community": 17,
       "norm_label": "test_simple_construction()"
     },
     {
@@ -1476,7 +1476,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L109",
       "id": "tests_test_manager_test_with_vault",
-      "community": 17,
+      "community": 15,
       "norm_label": "test_with_vault()"
     },
     {
@@ -1485,7 +1485,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L117",
       "id": "tests_test_manager_test_connection_context_manager",
-      "community": 16,
+      "community": 17,
       "norm_label": "test_connection_context_manager()"
     },
     {
@@ -1494,7 +1494,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L129",
       "id": "tests_test_manager_test_refresh_without_vault_raises",
-      "community": 16,
+      "community": 17,
       "norm_label": "test_refresh_without_vault_raises()"
     },
     {
@@ -1503,7 +1503,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L136",
       "id": "tests_test_manager_test_refresh_with_vault",
-      "community": 17,
+      "community": 15,
       "norm_label": "test_refresh_with_vault()"
     },
     {
@@ -1512,7 +1512,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L150",
       "id": "tests_test_manager_test_on_refresh_callbacks_fire",
-      "community": 17,
+      "community": 15,
       "norm_label": "test_on_refresh_callbacks_fire()"
     },
     {
@@ -1521,7 +1521,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L162",
       "id": "tests_test_manager_test_close_cancels_timer",
-      "community": 17,
+      "community": 15,
       "norm_label": "test_close_cancels_timer()"
     },
     {
@@ -1530,7 +1530,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L172",
       "id": "tests_test_manager_test_concurrent_refresh_only_one_wins",
-      "community": 17,
+      "community": 15,
       "norm_label": "test_concurrent_refresh_only_one_wins()"
     },
     {
@@ -1539,7 +1539,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L200",
       "id": "tests_test_manager_testconnectionauthretry",
-      "community": 16,
+      "community": 17,
       "norm_label": "testconnectionauthretry"
     },
     {
@@ -1548,7 +1548,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L209",
       "id": "tests_test_manager_test_checkout_auth_error_triggers_rotation",
-      "community": 17,
+      "community": 15,
       "norm_label": "test_checkout_auth_error_triggers_rotation()"
     },
     {
@@ -1557,7 +1557,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L239",
       "id": "tests_test_manager_test_mid_operation_error_not_retried",
-      "community": 17,
+      "community": 15,
       "norm_label": "test_mid_operation_error_not_retried()"
     },
     {
@@ -1566,7 +1566,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L259",
       "id": "tests_test_manager_test_no_double_yield_on_auth_error",
-      "community": 17,
+      "community": 15,
       "norm_label": "test_no_double_yield_on_auth_error()"
     },
     {
@@ -1575,7 +1575,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L296",
       "id": "tests_test_manager_testconnectionauthretry_test_non_auth_checkout_error_propagates",
-      "community": 16,
+      "community": 17,
       "norm_label": ".test_non_auth_checkout_error_propagates()"
     },
     {
@@ -1584,7 +1584,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L311",
       "id": "tests_test_manager_testhelpers",
-      "community": 13,
+      "community": 12,
       "norm_label": "testhelpers"
     },
     {
@@ -1593,7 +1593,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L312",
       "id": "tests_test_manager_testhelpers_test_is_auth_error_true",
-      "community": 13,
+      "community": 12,
       "norm_label": ".test_is_auth_error_true()"
     },
     {
@@ -1602,7 +1602,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L315",
       "id": "tests_test_manager_testhelpers_test_is_auth_error_false",
-      "community": 13,
+      "community": 12,
       "norm_label": ".test_is_auth_error_false()"
     },
     {
@@ -1611,7 +1611,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L318",
       "id": "tests_test_manager_testhelpers_test_drain_pool_calls_close",
-      "community": 13,
+      "community": 12,
       "norm_label": ".test_drain_pool_calls_close()"
     },
     {
@@ -1620,7 +1620,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L323",
       "id": "tests_test_manager_testhelpers_test_drain_pool_handles_timeout",
-      "community": 13,
+      "community": 12,
       "norm_label": ".test_drain_pool_handles_timeout()"
     },
     {
@@ -1629,7 +1629,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L1",
       "id": "tests_test_manager_rationale_1",
-      "community": 17,
+      "community": 15,
       "norm_label": "tests for manager.py \u2014 poolmanager, refreshguard, vaultrenewer."
     },
     {
@@ -1638,7 +1638,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L201",
       "id": "tests_test_manager_rationale_201",
-      "community": 16,
+      "community": 17,
       "norm_label": "regression tests for the auth-retry bug (story 1.1).      the old implementation"
     },
     {
@@ -1674,7 +1674,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L297",
       "id": "tests_test_manager_rationale_297",
-      "community": 16,
+      "community": 17,
       "norm_label": "non-auth checkout errors propagate without rotation attempt."
     },
     {
@@ -2268,7 +2268,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L1",
       "id": "tests_integration_test_security_py",
-      "community": 12,
+      "community": 13,
       "norm_label": "test_security.py"
     },
     {
@@ -2277,7 +2277,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L16",
       "id": "integration_test_security_testrejectunauthorized",
-      "community": 12,
+      "community": 13,
       "norm_label": "testrejectunauthorized"
     },
     {
@@ -2286,7 +2286,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L19",
       "id": "integration_test_security_testrejectunauthorized_test_no_password_rejected",
-      "community": 12,
+      "community": 13,
       "norm_label": ".test_no_password_rejected()"
     },
     {
@@ -2295,7 +2295,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L35",
       "id": "integration_test_security_testrejectunauthorized_test_wrong_password_rejected",
-      "community": 12,
+      "community": 13,
       "norm_label": ".test_wrong_password_rejected()"
     },
     {
@@ -2304,7 +2304,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L51",
       "id": "integration_test_security_testrejectunauthorized_test_correct_password_accepted",
-      "community": 12,
+      "community": 13,
       "norm_label": ".test_correct_password_accepted()"
     },
     {
@@ -2313,7 +2313,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L69",
       "id": "integration_test_security_testonrefreshcallback",
-      "community": 12,
+      "community": 13,
       "norm_label": "testonrefreshcallback"
     },
     {
@@ -2322,7 +2322,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L72",
       "id": "integration_test_security_testonrefreshcallback_test_on_refresh_fires_on_rotation",
-      "community": 12,
+      "community": 13,
       "norm_label": ".test_on_refresh_fires_on_rotation()"
     },
     {
@@ -2331,7 +2331,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L1",
       "id": "integration_test_security_rationale_1",
-      "community": 12,
+      "community": 13,
       "norm_label": "integration tests \u2014 security model verification.  phase 7 (gap 54): vault dev fi"
     },
     {
@@ -2340,7 +2340,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L17",
       "id": "integration_test_security_rationale_17",
-      "community": 12,
+      "community": 13,
       "norm_label": "verify pg_hba.conf rejects unauthorized connections."
     },
     {
@@ -2349,7 +2349,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L20",
       "id": "integration_test_security_rationale_20",
-      "community": 12,
+      "community": 13,
       "norm_label": "connection without password is rejected."
     },
     {
@@ -2358,7 +2358,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L36",
       "id": "integration_test_security_rationale_36",
-      "community": 12,
+      "community": 13,
       "norm_label": "connection with wrong password is rejected."
     },
     {
@@ -2367,7 +2367,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L52",
       "id": "integration_test_security_rationale_52",
-      "community": 12,
+      "community": 13,
       "norm_label": "connection with correct password succeeds (via local socket)."
     },
     {
@@ -2376,7 +2376,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L70",
       "id": "integration_test_security_rationale_70",
-      "community": 12,
+      "community": 13,
       "norm_label": "gap 47 l1: mock-level on_refresh callback test."
     },
     {
@@ -2385,7 +2385,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L73",
       "id": "integration_test_security_rationale_73",
-      "community": 12,
+      "community": 13,
       "norm_label": "verify on_refresh callbacks fire during credential rotation."
     },
     {
@@ -2799,7 +2799,7 @@
       "source_file": "",
       "source_location": "",
       "id": "exception",
-      "community": 13,
+      "community": 15,
       "norm_label": "exception"
     },
     {
@@ -3429,7 +3429,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L1",
       "id": "src_aethon_schema_driven_postgres_manager_py",
-      "community": 19,
+      "community": 12,
       "norm_label": "manager.py"
     },
     {
@@ -3438,7 +3438,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L35",
       "id": "aethon_schema_driven_postgres_manager_refreshguard",
-      "community": 10,
+      "community": 9,
       "norm_label": "refreshguard"
     },
     {
@@ -3447,7 +3447,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L41",
       "id": "aethon_schema_driven_postgres_manager_refreshguard_init",
-      "community": 10,
+      "community": 9,
       "norm_label": ".__init__()"
     },
     {
@@ -3456,7 +3456,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L46",
       "id": "aethon_schema_driven_postgres_manager_generation",
-      "community": 19,
+      "community": 12,
       "norm_label": "generation()"
     },
     {
@@ -3474,7 +3474,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L75",
       "id": "aethon_schema_driven_postgres_manager_refreshguard_set_pool",
-      "community": 10,
+      "community": 9,
       "norm_label": ".set_pool()"
     },
     {
@@ -3483,7 +3483,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L81",
       "id": "aethon_schema_driven_postgres_manager_pool",
-      "community": 19,
+      "community": 12,
       "norm_label": "pool()"
     },
     {
@@ -3492,7 +3492,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L85",
       "id": "aethon_schema_driven_postgres_manager_vaultrenewer",
-      "community": 9,
+      "community": 10,
       "norm_label": "vaultrenewer"
     },
     {
@@ -3501,7 +3501,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L92",
       "id": "aethon_schema_driven_postgres_manager_vaultrenewer_init",
-      "community": 9,
+      "community": 10,
       "norm_label": ".__init__()"
     },
     {
@@ -3510,7 +3510,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L104",
       "id": "aethon_schema_driven_postgres_manager_vaultrenewer_set_lease",
-      "community": 9,
+      "community": 10,
       "norm_label": ".set_lease()"
     },
     {
@@ -3519,7 +3519,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L108",
       "id": "aethon_schema_driven_postgres_manager_vaultrenewer_start_timer",
-      "community": 9,
+      "community": 10,
       "norm_label": ".start_timer()"
     },
     {
@@ -3528,7 +3528,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L118",
       "id": "aethon_schema_driven_postgres_manager_vaultrenewer_cancel_timer",
-      "community": 13,
+      "community": 19,
       "norm_label": ".cancel_timer()"
     },
     {
@@ -3537,7 +3537,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L123",
       "id": "aethon_schema_driven_postgres_manager_vaultrenewer_on_timer",
-      "community": 9,
+      "community": 10,
       "norm_label": "._on_timer()"
     },
     {
@@ -3555,7 +3555,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L144",
       "id": "aethon_schema_driven_postgres_manager_poolmanager",
-      "community": 16,
+      "community": 17,
       "norm_label": "poolmanager"
     },
     {
@@ -3564,7 +3564,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L154",
       "id": "aethon_schema_driven_postgres_manager_poolmanager_init",
-      "community": 10,
+      "community": 9,
       "norm_label": ".__init__()"
     },
     {
@@ -3573,7 +3573,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L162",
       "id": "aethon_schema_driven_postgres_manager_with_vault",
-      "community": 9,
+      "community": 10,
       "norm_label": "with_vault()"
     },
     {
@@ -3582,7 +3582,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L198",
       "id": "aethon_schema_driven_postgres_manager_connection",
-      "community": 19,
+      "community": 12,
       "norm_label": "connection()"
     },
     {
@@ -3600,7 +3600,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L234",
       "id": "aethon_schema_driven_postgres_manager_poolmanager_close",
-      "community": 13,
+      "community": 19,
       "norm_label": ".close()"
     },
     {
@@ -3618,7 +3618,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L267",
       "id": "aethon_schema_driven_postgres_manager_is_auth_error",
-      "community": 19,
+      "community": 12,
       "norm_label": "_is_auth_error()"
     },
     {
@@ -3627,7 +3627,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L273",
       "id": "aethon_schema_driven_postgres_manager_drain_pool",
-      "community": 13,
+      "community": 12,
       "norm_label": "_drain_pool()"
     },
     {
@@ -3636,7 +3636,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L1",
       "id": "aethon_schema_driven_postgres_manager_rationale_1",
-      "community": 19,
+      "community": 12,
       "norm_label": "poolmanager \u2014 credential refresh with concurrent-safety guarantees.  decomposed"
     },
     {
@@ -3645,7 +3645,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L36",
       "id": "aethon_schema_driven_postgres_manager_rationale_36",
-      "community": 10,
+      "community": 9,
       "norm_label": "generation counter + lock for concurrent-safe pool swap (gap 43/50).      lock w"
     },
     {
@@ -3663,7 +3663,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L76",
       "id": "aethon_schema_driven_postgres_manager_rationale_76",
-      "community": 10,
+      "community": 9,
       "norm_label": "set initial pool (called once at construction)."
     },
     {
@@ -3672,7 +3672,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L86",
       "id": "aethon_schema_driven_postgres_manager_rationale_86",
-      "community": 9,
+      "community": 10,
       "norm_label": "vault lease renewal before full credential rotation (gap 48).      timer is opt-"
     },
     {
@@ -3681,7 +3681,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L109",
       "id": "aethon_schema_driven_postgres_manager_rationale_109",
-      "community": 9,
+      "community": 10,
       "norm_label": "schedule renewal at 2/3 of ttl (gap 30: opt-in)."
     },
     {
@@ -3690,7 +3690,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L124",
       "id": "aethon_schema_driven_postgres_manager_rationale_124",
-      "community": 9,
+      "community": 10,
       "norm_label": "attempt renewal; fall back to full rotation."
     },
     {
@@ -3708,7 +3708,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L145",
       "id": "aethon_schema_driven_postgres_manager_rationale_145",
-      "community": 16,
+      "community": 17,
       "norm_label": "manages a connection pool with optional credential refresh.      simple usage (n"
     },
     {
@@ -3717,7 +3717,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L155",
       "id": "aethon_schema_driven_postgres_manager_rationale_155",
-      "community": 10,
+      "community": 9,
       "norm_label": "simple constructor for non-vault usage (gap 61)."
     },
     {
@@ -3753,7 +3753,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L235",
       "id": "aethon_schema_driven_postgres_manager_rationale_235",
-      "community": 13,
+      "community": 19,
       "norm_label": "shutdown: cancel timer, close pool."
     },
     {
@@ -3771,7 +3771,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L268",
       "id": "aethon_schema_driven_postgres_manager_rationale_268",
-      "community": 19,
+      "community": 12,
       "norm_label": "check if an exception indicates an authentication failure."
     },
     {
@@ -3780,7 +3780,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L274",
       "id": "aethon_schema_driven_postgres_manager_rationale_274",
-      "community": 13,
+      "community": 12,
       "norm_label": "drain old pool with bounded timeout (gap 60)."
     },
     {
@@ -3789,7 +3789,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L1",
       "id": "changelog_md",
-      "community": 15,
+      "community": 16,
       "norm_label": "changelog.md"
     },
     {
@@ -3798,7 +3798,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L1",
       "id": "schema_driven_changelog_changelog",
-      "community": 15,
+      "community": 16,
       "norm_label": "changelog"
     },
     {
@@ -3807,7 +3807,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L6",
       "id": "schema_driven_changelog_1_0_0_2026_06_14",
-      "community": 15,
+      "community": 16,
       "norm_label": "[1.0.0] - 2026-06-14"
     },
     {
@@ -3816,7 +3816,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L11",
       "id": "schema_driven_changelog_added",
-      "community": 15,
+      "community": 16,
       "norm_label": "added"
     },
     {
@@ -3825,7 +3825,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L29",
       "id": "schema_driven_changelog_changed",
-      "community": 15,
+      "community": 16,
       "norm_label": "changed"
     },
     {
@@ -3834,7 +3834,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L36",
       "id": "schema_driven_changelog_removed",
-      "community": 15,
+      "community": 16,
       "norm_label": "removed"
     },
     {
@@ -3843,7 +3843,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L42",
       "id": "schema_driven_changelog_0_3_0_2026_06",
-      "community": 15,
+      "community": 16,
       "norm_label": "[0.3.0] - 2026-06"
     },
     {
@@ -3852,7 +3852,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L44",
       "id": "schema_driven_changelog_added_44",
-      "community": 15,
+      "community": 16,
       "norm_label": "added"
     },
     {
@@ -3861,7 +3861,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L49",
       "id": "schema_driven_changelog_0_2_0_2026_06",
-      "community": 15,
+      "community": 16,
       "norm_label": "[0.2.0] - 2026-06"
     },
     {
@@ -3870,7 +3870,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L51",
       "id": "schema_driven_changelog_added_51",
-      "community": 15,
+      "community": 16,
       "norm_label": "added"
     },
     {
@@ -3879,7 +3879,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L56",
       "id": "schema_driven_changelog_0_1_0_2026_05",
-      "community": 15,
+      "community": 16,
       "norm_label": "[0.1.0] - 2026-05"
     },
     {
@@ -3888,7 +3888,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L58",
       "id": "schema_driven_changelog_added_58",
-      "community": 15,
+      "community": 16,
       "norm_label": "added"
     },
     {
@@ -4085,7 +4085,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L34",
-      "community": 10,
+      "community": 9,
       "norm_label": "generation counter + lock for concurrent-safe pool swap (gap 43/50).      lock w",
       "id": "aethon_schema_driven_postgres_manager_rationale_34"
     },
@@ -4103,7 +4103,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L74",
-      "community": 10,
+      "community": 9,
       "norm_label": "set initial pool (called once at construction).",
       "id": "aethon_schema_driven_postgres_manager_rationale_74"
     },
@@ -4112,7 +4112,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L84",
-      "community": 9,
+      "community": 10,
       "norm_label": "vault lease renewal before full credential rotation (gap 48).      timer is opt-",
       "id": "aethon_schema_driven_postgres_manager_rationale_84"
     },
@@ -4121,7 +4121,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L107",
-      "community": 9,
+      "community": 10,
       "norm_label": "schedule renewal at 2/3 of ttl (gap 30: opt-in).",
       "id": "aethon_schema_driven_postgres_manager_rationale_107"
     },
@@ -4130,7 +4130,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L122",
-      "community": 9,
+      "community": 10,
       "norm_label": "attempt renewal; fall back to full rotation.",
       "id": "aethon_schema_driven_postgres_manager_rationale_122"
     },
@@ -4148,7 +4148,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L143",
-      "community": 16,
+      "community": 17,
       "norm_label": "manages a connection pool with optional credential refresh.      simple usage (n",
       "id": "aethon_schema_driven_postgres_manager_rationale_143"
     },
@@ -4157,7 +4157,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L153",
-      "community": 10,
+      "community": 9,
       "norm_label": "simple constructor for non-vault usage (gap 61).",
       "id": "aethon_schema_driven_postgres_manager_rationale_153"
     },
@@ -4193,7 +4193,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L219",
-      "community": 13,
+      "community": 19,
       "norm_label": "shutdown: cancel timer, close pool.",
       "id": "aethon_schema_driven_postgres_manager_rationale_219"
     },
@@ -4211,7 +4211,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L252",
-      "community": 19,
+      "community": 12,
       "norm_label": "check if an exception indicates an authentication failure.",
       "id": "aethon_schema_driven_postgres_manager_rationale_252"
     },
@@ -4220,7 +4220,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L258",
-      "community": 13,
+      "community": 12,
       "norm_label": "drain old pool with bounded timeout (gap 60).",
       "id": "aethon_schema_driven_postgres_manager_rationale_258"
     },
@@ -7699,9 +7699,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L200",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_manager_py",
-      "target": "tests_test_manager_testconnectionauthretry",
-      "confidence_score": 1.0
+      "target": "tests_test_manager_testconnectionauthretry"
     },
     {
       "relation": "contains",
@@ -7709,9 +7709,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L209",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_manager_py",
-      "target": "tests_test_manager_test_checkout_auth_error_triggers_rotation",
-      "confidence_score": 1.0
+      "target": "tests_test_manager_test_checkout_auth_error_triggers_rotation"
     },
     {
       "relation": "contains",
@@ -7719,9 +7719,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L239",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_manager_py",
-      "target": "tests_test_manager_test_mid_operation_error_not_retried",
-      "confidence_score": 1.0
+      "target": "tests_test_manager_test_mid_operation_error_not_retried"
     },
     {
       "relation": "contains",
@@ -7729,9 +7729,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L259",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_manager_py",
-      "target": "tests_test_manager_test_no_double_yield_on_auth_error",
-      "confidence_score": 1.0
+      "target": "tests_test_manager_test_no_double_yield_on_auth_error"
     },
     {
       "relation": "contains",
@@ -7859,9 +7859,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L230",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_manager_test_checkout_auth_error_triggers_rotation",
-      "target": "tests_test_manager_cfg",
-      "confidence_score": 1.0
+      "target": "tests_test_manager_cfg"
     },
     {
       "relation": "calls",
@@ -7870,9 +7870,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L250",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_manager_test_mid_operation_error_not_retried",
-      "target": "tests_test_manager_cfg",
-      "confidence_score": 1.0
+      "target": "tests_test_manager_cfg"
     },
     {
       "relation": "calls",
@@ -7881,9 +7881,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L284",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_manager_test_no_double_yield_on_auth_error",
-      "target": "tests_test_manager_cfg",
-      "confidence_score": 1.0
+      "target": "tests_test_manager_cfg"
     },
     {
       "relation": "calls",
@@ -8295,9 +8295,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L296",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_manager_testconnectionauthretry",
-      "target": "tests_test_manager_testconnectionauthretry_test_non_auth_checkout_error_propagates",
-      "confidence_score": 1.0
+      "target": "tests_test_manager_testconnectionauthretry_test_non_auth_checkout_error_propagates"
     },
     {
       "relation": "rationale_for",
@@ -8305,9 +8305,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L201",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_manager_rationale_201",
-      "target": "tests_test_manager_testconnectionauthretry",
-      "confidence_score": 1.0
+      "target": "tests_test_manager_testconnectionauthretry"
     },
     {
       "relation": "uses",
@@ -8315,9 +8315,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L9",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_manager_testconnectionauthretry",
-      "target": "aethon_schema_driven_postgres_exceptions_credentialrefresherror",
-      "confidence_score": 0.5
+      "target": "aethon_schema_driven_postgres_exceptions_credentialrefresherror"
     },
     {
       "relation": "uses",
@@ -8325,9 +8325,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_manager_testconnectionauthretry",
-      "target": "aethon_schema_driven_postgres_manager_poolmanager",
-      "confidence_score": 0.5
+      "target": "aethon_schema_driven_postgres_manager_poolmanager"
     },
     {
       "relation": "uses",
@@ -8335,9 +8335,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_manager_testconnectionauthretry",
-      "target": "aethon_schema_driven_postgres_manager_refreshguard",
-      "confidence_score": 0.5
+      "target": "aethon_schema_driven_postgres_manager_refreshguard"
     },
     {
       "relation": "uses",
@@ -8345,9 +8345,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L10",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_manager_testconnectionauthretry",
-      "target": "aethon_schema_driven_postgres_manager_vaultrenewer",
-      "confidence_score": 0.5
+      "target": "aethon_schema_driven_postgres_manager_vaultrenewer"
     },
     {
       "relation": "uses",
@@ -8355,9 +8355,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L17",
       "weight": 0.8,
+      "confidence_score": 0.5,
       "source": "tests_test_manager_testconnectionauthretry",
-      "target": "aethon_schema_driven_postgres_models_poolconfig",
-      "confidence_score": 0.5
+      "target": "aethon_schema_driven_postgres_models_poolconfig"
     },
     {
       "relation": "calls",
@@ -8387,9 +8387,9 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L297",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_manager_rationale_297",
-      "target": "tests_test_manager_testconnectionauthretry_test_non_auth_checkout_error_propagates",
-      "confidence_score": 1.0
+      "target": "tests_test_manager_testconnectionauthretry_test_non_auth_checkout_error_propagates"
     },
     {
       "relation": "calls",
@@ -11453,9 +11453,9 @@
       "source_file": "src/aethon_schema_driven_postgres/migrate.py",
       "source_location": "L48",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_migrate_rationale_48",
-      "target": "aethon_schema_driven_postgres_migrate_discover_migrations",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_migrate_discover_migrations"
     },
     {
       "relation": "rationale_for",
@@ -11506,9 +11506,9 @@
       "source_file": "src/aethon_schema_driven_postgres/migrate.py",
       "source_location": "L70",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_migrate_rationale_70",
-      "target": "aethon_schema_driven_postgres_migrate_migrate",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_migrate_migrate"
     },
     {
       "relation": "rationale_for",
@@ -11526,9 +11526,9 @@
       "source_file": "src/aethon_schema_driven_postgres/migrate.py",
       "source_location": "L108",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_migrate_rationale_108",
-      "target": "aethon_schema_driven_postgres_migrate_acquire_lock",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_migrate_acquire_lock"
     },
     {
       "relation": "rationale_for",
@@ -11546,9 +11546,9 @@
       "source_file": "src/aethon_schema_driven_postgres/migrate.py",
       "source_location": "L119",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_migrate_rationale_119",
-      "target": "aethon_schema_driven_postgres_migrate_release_lock",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_migrate_release_lock"
     },
     {
       "relation": "rationale_for",
@@ -11566,9 +11566,9 @@
       "source_file": "src/aethon_schema_driven_postgres/migrate.py",
       "source_location": "L133",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_migrate_rationale_133",
-      "target": "aethon_schema_driven_postgres_migrate_run_migrations",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_migrate_run_migrations"
     },
     {
       "relation": "rationale_for",
@@ -11727,9 +11727,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_36",
-      "target": "aethon_schema_driven_postgres_manager_refreshguard",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_refreshguard"
     },
     {
       "relation": "rationale_for",
@@ -11758,9 +11758,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_55",
-      "target": "aethon_schema_driven_postgres_manager_refreshguard_try_refresh",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_refreshguard_try_refresh"
     },
     {
       "relation": "rationale_for",
@@ -11789,9 +11789,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L76",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_76",
-      "target": "aethon_schema_driven_postgres_manager_refreshguard_set_pool",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_refreshguard_set_pool"
     },
     {
       "relation": "rationale_for",
@@ -11880,9 +11880,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L86",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_86",
-      "target": "aethon_schema_driven_postgres_manager_vaultrenewer",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_vaultrenewer"
     },
     {
       "relation": "rationale_for",
@@ -11944,9 +11944,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L109",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_109",
-      "target": "aethon_schema_driven_postgres_manager_vaultrenewer_start_timer",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_vaultrenewer_start_timer"
     },
     {
       "relation": "rationale_for",
@@ -11975,9 +11975,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L124",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_124",
-      "target": "aethon_schema_driven_postgres_manager_vaultrenewer_on_timer",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_vaultrenewer_on_timer"
     },
     {
       "relation": "rationale_for",
@@ -12006,9 +12006,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L136",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_136",
-      "target": "aethon_schema_driven_postgres_manager_vaultrenewer_get_new_credentials",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_vaultrenewer_get_new_credentials"
     },
     {
       "relation": "rationale_for",
@@ -12066,9 +12066,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L145",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_145",
-      "target": "aethon_schema_driven_postgres_manager_poolmanager",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_poolmanager"
     },
     {
       "relation": "rationale_for",
@@ -12086,9 +12086,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L155",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_155",
-      "target": "aethon_schema_driven_postgres_manager_poolmanager_init",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_poolmanager_init"
     },
     {
       "relation": "rationale_for",
@@ -12139,9 +12139,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L231",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_231",
-      "target": "aethon_schema_driven_postgres_manager_poolmanager_refresh",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_poolmanager_refresh"
     },
     {
       "relation": "rationale_for",
@@ -12170,9 +12170,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L235",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_235",
-      "target": "aethon_schema_driven_postgres_manager_poolmanager_close",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_poolmanager_close"
     },
     {
       "relation": "rationale_for",
@@ -12201,9 +12201,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L241",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_241",
-      "target": "aethon_schema_driven_postgres_manager_poolmanager_rotate",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_poolmanager_rotate"
     },
     {
       "relation": "rationale_for",
@@ -12221,9 +12221,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L268",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_268",
-      "target": "aethon_schema_driven_postgres_manager_is_auth_error",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_is_auth_error"
     },
     {
       "relation": "rationale_for",
@@ -12241,9 +12241,9 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L274",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "aethon_schema_driven_postgres_manager_rationale_274",
-      "target": "aethon_schema_driven_postgres_manager_drain_pool",
-      "confidence_score": 1.0
+      "target": "aethon_schema_driven_postgres_manager_drain_pool"
     },
     {
       "relation": "rationale_for",
@@ -12261,9 +12261,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "changelog_md",
-      "target": "schema_driven_changelog_changelog",
-      "confidence_score": 1.0
+      "target": "schema_driven_changelog_changelog"
     },
     {
       "relation": "contains",
@@ -12271,9 +12271,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_changelog_changelog",
-      "target": "schema_driven_changelog_1_0_0_2026_06_14",
-      "confidence_score": 1.0
+      "target": "schema_driven_changelog_1_0_0_2026_06_14"
     },
     {
       "relation": "contains",
@@ -12281,9 +12281,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L42",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_changelog_changelog",
-      "target": "schema_driven_changelog_0_3_0_2026_06",
-      "confidence_score": 1.0
+      "target": "schema_driven_changelog_0_3_0_2026_06"
     },
     {
       "relation": "contains",
@@ -12291,9 +12291,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_changelog_changelog",
-      "target": "schema_driven_changelog_0_2_0_2026_06",
-      "confidence_score": 1.0
+      "target": "schema_driven_changelog_0_2_0_2026_06"
     },
     {
       "relation": "contains",
@@ -12301,9 +12301,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L56",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_changelog_changelog",
-      "target": "schema_driven_changelog_0_1_0_2026_05",
-      "confidence_score": 1.0
+      "target": "schema_driven_changelog_0_1_0_2026_05"
     },
     {
       "relation": "contains",
@@ -12311,9 +12311,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_changelog_1_0_0_2026_06_14",
-      "target": "schema_driven_changelog_added",
-      "confidence_score": 1.0
+      "target": "schema_driven_changelog_added"
     },
     {
       "relation": "contains",
@@ -12321,9 +12321,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L29",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_changelog_1_0_0_2026_06_14",
-      "target": "schema_driven_changelog_changed",
-      "confidence_score": 1.0
+      "target": "schema_driven_changelog_changed"
     },
     {
       "relation": "contains",
@@ -12331,9 +12331,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_changelog_1_0_0_2026_06_14",
-      "target": "schema_driven_changelog_removed",
-      "confidence_score": 1.0
+      "target": "schema_driven_changelog_removed"
     },
     {
       "relation": "contains",
@@ -12341,9 +12341,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L44",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_changelog_0_3_0_2026_06",
-      "target": "schema_driven_changelog_added_44",
-      "confidence_score": 1.0
+      "target": "schema_driven_changelog_added_44"
     },
     {
       "relation": "contains",
@@ -12351,9 +12351,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L51",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_changelog_0_2_0_2026_06",
-      "target": "schema_driven_changelog_added_51",
-      "confidence_score": 1.0
+      "target": "schema_driven_changelog_added_51"
     },
     {
       "relation": "contains",
@@ -12361,9 +12361,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_changelog_0_1_0_2026_05",
-      "target": "schema_driven_changelog_added_58",
-      "confidence_score": 1.0
+      "target": "schema_driven_changelog_added_58"
     },
     {
       "relation": "contains",
@@ -12371,9 +12371,9 @@
       "source_file": "README.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_md",
-      "target": "schema_driven_readme_aethon_schema_driven_postgres",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_aethon_schema_driven_postgres"
     },
     {
       "relation": "contains",
@@ -12391,9 +12391,9 @@
       "source_file": "README.md",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_readme_aethon_schema_driven_postgres",
-      "target": "schema_driven_readme_1_what_breaks_without_this",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_1_what_breaks_without_this"
     },
     {
       "relation": "contains",
@@ -12401,9 +12401,9 @@
       "source_file": "README.md",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_readme_aethon_schema_driven_postgres",
-      "target": "schema_driven_readme_2_minimal_working_example",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_2_minimal_working_example"
     },
     {
       "relation": "contains",
@@ -12411,9 +12411,9 @@
       "source_file": "README.md",
       "source_location": "L107",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_readme_aethon_schema_driven_postgres",
-      "target": "schema_driven_readme_3_how_does_it_work",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_3_how_does_it_work"
     },
     {
       "relation": "contains",
@@ -12421,9 +12421,9 @@
       "source_file": "README.md",
       "source_location": "L151",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_readme_aethon_schema_driven_postgres",
-      "target": "schema_driven_readme_error_handling",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_error_handling"
     },
     {
       "relation": "contains",
@@ -12431,9 +12431,9 @@
       "source_file": "README.md",
       "source_location": "L164",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_readme_aethon_schema_driven_postgres",
-      "target": "schema_driven_readme_configuration",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_configuration"
     },
     {
       "relation": "contains",
@@ -12441,9 +12441,9 @@
       "source_file": "README.md",
       "source_location": "L195",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_readme_aethon_schema_driven_postgres",
-      "target": "schema_driven_readme_graphify",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_graphify"
     },
     {
       "relation": "contains",
@@ -12451,9 +12451,9 @@
       "source_file": "README.md",
       "source_location": "L201",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_readme_aethon_schema_driven_postgres",
-      "target": "schema_driven_readme_references",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_references"
     },
     {
       "relation": "contains",
@@ -12481,9 +12481,9 @@
       "source_file": "README.md",
       "source_location": "L87",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_readme_2_minimal_working_example",
-      "target": "schema_driven_readme_vault_credential_rotation_production",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_vault_credential_rotation_production"
     },
     {
       "relation": "contains",
@@ -12501,9 +12501,9 @@
       "source_file": "README.md",
       "source_location": "L89",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_readme_vault_credential_rotation_production",
-      "target": "schema_driven_readme_codeblock_2",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_codeblock_2"
     },
     {
       "relation": "contains",
@@ -12521,9 +12521,9 @@
       "source_file": "README.md",
       "source_location": "L109",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_readme_3_how_does_it_work",
-      "target": "schema_driven_readme_codeblock_3",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_codeblock_3"
     },
     {
       "relation": "contains",
@@ -12531,9 +12531,9 @@
       "source_file": "README.md",
       "source_location": "L134",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_readme_3_how_does_it_work",
-      "target": "schema_driven_readme_key_design_decisions",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_key_design_decisions"
     },
     {
       "relation": "contains",
@@ -12561,9 +12561,9 @@
       "source_file": "README.md",
       "source_location": "L166",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_readme_configuration",
-      "target": "schema_driven_readme_poolconfig",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_poolconfig"
     },
     {
       "relation": "contains",
@@ -12571,9 +12571,9 @@
       "source_file": "README.md",
       "source_location": "L183",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "schema_driven_readme_configuration",
-      "target": "schema_driven_readme_environment_variables",
-      "confidence_score": 1.0
+      "target": "schema_driven_readme_environment_variables"
     },
     {
       "relation": "contains",
@@ -12607,5 +12607,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "dd042487b216bf964f3f1d8959bf53dd9179cc03"
+  "built_at_commit": "21071984bd68d60bd4c02d327a96df357c32e105"
 }

@@ -5,12 +5,12 @@
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 470 nodes · 814 edges · 37 communities (21 shown, 16 thin omitted)
+- 470 nodes · 814 edges · 37 communities (20 shown, 17 thin omitted)
 - Extraction: 69% EXTRACTED · 31% INFERRED · 0% AMBIGUOUS · INFERRED: 251 edges (avg confidence: 0.63)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `dd042487`
+- Built from commit: `21071984`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -75,7 +75,7 @@
 - `TestLoadConstraints` --uses--> `IntrospectionError`  [INFERRED]
   tests/test_table.py → src/aethon_schema_driven_postgres/exceptions.py
 
-## Communities (37 total, 16 thin omitted)
+## Communities (37 total, 17 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.07
@@ -111,61 +111,57 @@ Nodes (12): _cfg(), _make_pool_and_table(), Tests for ABC + PoolManager wiring (
 
 ### Community 9 - "Community 9"
 Cohesion: 0.17
-Nodes (9): Schedule renewal at 2/3 of TTL (Gap 30: opt-in)., Schedule renewal at 2/3 of TTL (Gap 30: opt-in)., Attempt renewal; fall back to full rotation., Attempt renewal; fall back to full rotation., Vault lease renewal before full credential rotation (Gap 48).      Timer is opt-, Vault lease renewal before full credential rotation (Gap 48).      Timer is opt-, VaultRenewer, with_vault() (+1 more)
+Nodes (8): Simple constructor for non-Vault usage (Gap 61)., Simple constructor for non-Vault usage (Gap 61)., Generation counter + lock for concurrent-safe pool swap (Gap 43/50).      Lock w, Generation counter + lock for concurrent-safe pool swap (Gap 43/50).      Lock w, Set initial pool (called once at construction)., Set initial pool (called once at construction)., RefreshGuard, TestRefreshGuard
 
 ### Community 10 - "Community 10"
 Cohesion: 0.17
-Nodes (8): Simple constructor for non-Vault usage (Gap 61)., Simple constructor for non-Vault usage (Gap 61)., Generation counter + lock for concurrent-safe pool swap (Gap 43/50).      Lock w, Generation counter + lock for concurrent-safe pool swap (Gap 43/50).      Lock w, Set initial pool (called once at construction)., Set initial pool (called once at construction)., RefreshGuard, TestRefreshGuard
+Nodes (9): Schedule renewal at 2/3 of TTL (Gap 30: opt-in)., Schedule renewal at 2/3 of TTL (Gap 30: opt-in)., Attempt renewal; fall back to full rotation., Attempt renewal; fall back to full rotation., Vault lease renewal before full credential rotation (Gap 48).      Timer is opt-, Vault lease renewal before full credential rotation (Gap 48).      Timer is opt-, VaultRenewer, with_vault() (+1 more)
 
 ### Community 11 - "Community 11"
 Cohesion: 0.18
 Nodes (15): 1. What breaks without this?, 2. Minimal working example, 3. How does it work?, aethon-schema-driven-db, aethon-schema-driven-postgres, code:python (from aethon_schema_driven_postgres import PoolManager, PoolC), code:mermaid (graph LR), Configuration (+7 more)
 
 ### Community 12 - "Community 12"
-Cohesion: 0.14
-Nodes (9): Integration tests — security model verification.  Phase 7 (Gap 54): Vault dev fi, Verify pg_hba.conf rejects unauthorized connections., Connection without password is rejected., Connection with wrong password is rejected., Connection with correct password succeeds (via local socket)., Gap 47 L1: mock-level on_refresh callback test., Verify on_refresh callbacks fire during credential rotation., TestOnRefreshCallback (+1 more)
+Cohesion: 0.16
+Nodes (9): connection(), _drain_pool(), _is_auth_error(), PoolManager — credential refresh with concurrent-safety guarantees.  Decomposed, Check if an exception indicates an authentication failure., Drain old pool with bounded timeout (Gap 60)., Check if an exception indicates an authentication failure., Drain old pool with bounded timeout (Gap 60). (+1 more)
 
 ### Community 13 - "Community 13"
-Cohesion: 0.18
-Nodes (7): _drain_pool(), Shutdown: cancel timer, close pool., Shutdown: cancel timer, close pool., Drain old pool with bounded timeout (Gap 60)., Drain old pool with bounded timeout (Gap 60)., Exception, TestHelpers
+Cohesion: 0.14
+Nodes (9): Integration tests — security model verification.  Phase 7 (Gap 54): Vault dev fi, Verify pg_hba.conf rejects unauthorized connections., Connection without password is rejected., Connection with wrong password is rejected., Connection with correct password succeeds (via local socket)., Gap 47 L1: mock-level on_refresh callback test., Verify on_refresh callbacks fire during credential rotation., TestOnRefreshCallback (+1 more)
 
 ### Community 14 - "Community 14"
 Cohesion: 0.17
 Nodes (8): Get fresh credentials from the provider., Get fresh credentials from the provider., Manually trigger credential rotation., Perform credential rotation with concurrent-safety., Manually trigger credential rotation., Perform credential rotation with concurrent-safety., Attempt a pool refresh if generation hasn't advanced.          Returns (new_pool, Attempt a pool refresh if generation hasn't advanced.          Returns (new_pool
 
 ### Community 15 - "Community 15"
+Cohesion: 0.3
+Nodes (11): Exception, _cfg(), Tests for manager.py — PoolManager, RefreshGuard, VaultRenewer., test_checkout_auth_error_triggers_rotation(), test_close_cancels_timer(), test_concurrent_refresh_only_one_wins(), test_mid_operation_error_not_retried(), test_no_double_yield_on_auth_error() (+3 more)
+
+### Community 16 - "Community 16"
 Cohesion: 0.17
 Nodes (11): [0.1.0] - 2026-05, [0.2.0] - 2026-06, [0.3.0] - 2026-06, [1.0.0] - 2026-06-14, Added, Added, Added, Added (+3 more)
 
-### Community 16 - "Community 16"
+### Community 17 - "Community 17"
 Cohesion: 0.2
 Nodes (10): PoolManager, Manages a connection pool with optional credential refresh.      Simple usage (n, Manages a connection pool with optional credential refresh.      Simple usage (n, Regression tests for the auth-retry bug (Story 1.1).      The old implementation, Non-auth checkout errors propagate without rotation attempt., test_connection_context_manager(), test_refresh_without_vault_raises(), test_simple_construction() (+2 more)
-
-### Community 17 - "Community 17"
-Cohesion: 0.33
-Nodes (10): _cfg(), Tests for manager.py — PoolManager, RefreshGuard, VaultRenewer., test_checkout_auth_error_triggers_rotation(), test_close_cancels_timer(), test_concurrent_refresh_only_one_wins(), test_mid_operation_error_not_retried(), test_no_double_yield_on_auth_error(), test_on_refresh_callbacks_fire() (+2 more)
 
 ### Community 18 - "Community 18"
 Cohesion: 0.24
 Nodes (9): _docker_available(), pg17_container(), Vault dev server + PG17 test fixtures for integration tests.  Run integration te, Check if vault CLI is on PATH., Check if docker is available., Start a Vault dev server for the test session.      Yields (addr, token) tuple., Start PG17+TimescaleDB container for integration tests.      Yields (host, port,, _vault_available() (+1 more)
 
-### Community 19 - "Community 19"
-Cohesion: 0.29
-Nodes (5): connection(), _is_auth_error(), PoolManager — credential refresh with concurrent-safety guarantees.  Decomposed, Check if an exception indicates an authentication failure., Check if an exception indicates an authentication failure.
-
 ## Knowledge Gaps
 - **148 isolated node(s):** `Tests for lifecycle.py — startup/shutdown.`, `Tests for healthcheck.py — healthcheck with callable interface (Gap 44).`, `Build a mock get_connection callable.`, `Tests for table.py — SchemaDrivenTable ABC.`, `Create a concrete subclass with mocked connection.` (+143 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **16 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **17 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `PoolConfig` connect `Community 4` to `Community 0`, `Community 1`, `Community 5`, `Community 6`, `Community 8`, `Community 9`, `Community 10`, `Community 12`, `Community 13`, `Community 16`, `Community 17`?**
+- **Why does `PoolConfig` connect `Community 4` to `Community 0`, `Community 1`, `Community 5`, `Community 6`, `Community 8`, `Community 9`, `Community 10`, `Community 12`, `Community 13`, `Community 15`, `Community 17`?**
   _High betweenness centrality (0.261) - this node is a cross-community bridge._
 - **Why does `SchemaDrivenTable` connect `Community 2` to `Community 0`, `Community 3`, `Community 4`, `Community 6`, `Community 8`?**
   _High betweenness centrality (0.200) - this node is a cross-community bridge._
-- **Why does `PoolManager` connect `Community 16` to `Community 0`, `Community 1`, `Community 4`, `Community 6`, `Community 8`, `Community 9`, `Community 10`, `Community 12`, `Community 13`, `Community 14`, `Community 19`?**
+- **Why does `PoolManager` connect `Community 17` to `Community 0`, `Community 1`, `Community 4`, `Community 6`, `Community 8`, `Community 9`, `Community 10`, `Community 12`, `Community 13`, `Community 14`, `Community 19`?**
   _High betweenness centrality (0.151) - this node is a cross-community bridge._
 - **Are the 48 inferred relationships involving `PoolConfig` (e.g. with `TestStartup` and `TestShutdown`) actually correct?**
   _`PoolConfig` has 48 INFERRED edges - model-reasoned connections that need verification._
