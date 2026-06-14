@@ -197,6 +197,117 @@ class TestPoolManager:
         assert all(r == "ok" for r in results)
 
 
+class TestConnectionAuthRetry:
+    """Regression tests for the auth-retry bug (Story 1.1).
+
+    The old implementation yielded inside try/except, causing a double-yield
+    crash when auth errors occurred mid-operation. The fix separates checkout
+    failure handling from mid-operation exceptions.
+    """
+
+    @patch("aethon_schema_driven_postgres.manager.create_pool")
+    def test_checkout_auth_error_triggers_rotation(self, mock_create):
+        """Auth error on checkout -> rotate -> retry checkout once."""
+        first_pool = MagicMock()
+        second_pool = MagicMock()
+
+        # First pool: checkout raises auth error
+        bad_cm = MagicMock()
+        bad_cm.__enter__ = MagicMock(
+            side_effect=Exception("password authentication failed for user")
+        )
+        first_pool.connection.return_value = bad_cm
+
+        # Second pool (after rotation): checkout succeeds
+        good_conn = MagicMock()
+        good_cm = MagicMock()
+        good_cm.__enter__ = MagicMock(return_value=good_conn)
+        good_cm.__exit__ = MagicMock(return_value=False)
+        second_pool.connection.return_value = good_cm
+
+        mock_create.side_effect = [first_pool, second_pool]
+        provider = MagicMock(side_effect=[
+            (_cfg("p1"), "l1", 3600),
+            (_cfg("p2"), "l2", 3600),
+        ])
+        pm = PoolManager.with_vault(provider)
+
+        with pm.connection() as c:
+            assert c is good_conn
+
+    @patch("aethon_schema_driven_postgres.manager.create_pool")
+    def test_mid_operation_error_not_retried(self, mock_create):
+        """Errors during caller operations (after checkout) are NOT retried."""
+        pool = MagicMock()
+        conn = MagicMock()
+        cm = MagicMock()
+        cm.__enter__ = MagicMock(return_value=conn)
+        cm.__exit__ = MagicMock(return_value=False)
+        pool.connection.return_value = cm
+
+        mock_create.return_value = pool
+        provider = MagicMock(side_effect=[
+            (_cfg("p1"), "l1", 3600),
+        ])
+        pm = PoolManager.with_vault(provider)
+
+        with pytest.raises(RuntimeError, match="query failed"):
+            with pm.connection() as c:
+                raise RuntimeError("query failed")
+
+    @patch("aethon_schema_driven_postgres.manager.create_pool")
+    def test_no_double_yield_on_auth_error(self, mock_create):
+        """The old bug: yield inside try/except caused double-yield RuntimeError.
+
+        This test verifies the fix doesn't crash when the pool context
+        manager is used normally after an auth-retry checkout.
+        """
+        first_pool = MagicMock()
+        second_pool = MagicMock()
+
+        # First pool checkout fails with auth error
+        bad_cm = MagicMock()
+        bad_cm.__enter__ = MagicMock(
+            side_effect=Exception("authentication failed")
+        )
+        first_pool.connection.return_value = bad_cm
+
+        # Second pool checkout works, caller does work, exits cleanly
+        good_conn = MagicMock()
+        good_cm = MagicMock()
+        good_cm.__enter__ = MagicMock(return_value=good_conn)
+        good_cm.__exit__ = MagicMock(return_value=False)
+        second_pool.connection.return_value = good_cm
+
+        mock_create.side_effect = [first_pool, second_pool]
+        provider = MagicMock(side_effect=[
+            (_cfg("p1"), "l1", 3600),
+            (_cfg("p2"), "l2", 3600),
+        ])
+        pm = PoolManager.with_vault(provider)
+
+        # This should NOT raise RuntimeError("generator already executing")
+        with pm.connection() as c:
+            c.execute("SELECT 1")
+
+        # Verify __exit__ was called on the good context manager
+        good_cm.__exit__.assert_called_once_with(None, None, None)
+
+    def test_non_auth_checkout_error_propagates(self):
+        """Non-auth checkout errors propagate without rotation attempt."""
+        pool = MagicMock()
+        bad_cm = MagicMock()
+        bad_cm.__enter__ = MagicMock(
+            side_effect=ConnectionError("connection refused")
+        )
+        pool.connection.return_value = bad_cm
+
+        pm = PoolManager(pool)
+        with pytest.raises(ConnectionError, match="connection refused"):
+            with pm.connection():
+                pass  # pragma: no cover
+
+
 class TestHelpers:
     def test_is_auth_error_true(self):
         assert _is_auth_error(Exception("password authentication failed for user"))

@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import logging
 import os
+import sys
 import threading
 from collections.abc import Callable
 from contextlib import contextmanager
@@ -197,20 +198,34 @@ class PoolManager:
     def connection(self) -> Any:
         """Get a connection with auth-retry on checkout (Gap 39).
 
-        If checkout fails with OperationalError, triggers a credential
-        refresh and retries once.
+        If checkout fails with an auth error, triggers a credential
+        refresh and retries once. Auth errors during caller operations
+        (after checkout succeeds) are NOT retried — only checkout
+        failures trigger rotation.
+
+        The checkout attempt is separated from the yield to avoid
+        double-yield in a @contextmanager (which would crash with
+        RuntimeError).
         """
+        conn = None
         try:
-            with self._guard.pool.connection() as conn:
-                yield conn
+            cm = self._guard.pool.connection()
+            conn = cm.__enter__()
         except Exception as exc:
             if self._renewer and _is_auth_error(exc):
                 logger.warning("Auth error on checkout, rotating: %s", exc)
                 self._rotate()
-                with self._guard.pool.connection() as conn:
-                    yield conn
+                cm = self._guard.pool.connection()
+                conn = cm.__enter__()
             else:
                 raise
+        try:
+            yield conn
+        except BaseException:
+            cm.__exit__(*sys.exc_info())
+            raise
+        else:
+            cm.__exit__(None, None, None)
 
     def refresh(self) -> None:
         """Manually trigger credential rotation."""
