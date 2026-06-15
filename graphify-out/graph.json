@@ -1332,7 +1332,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L1",
       "id": "tests_test_manager_py",
-      "community": 15,
+      "community": 17,
       "norm_label": "test_manager.py"
     },
     {
@@ -1341,7 +1341,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L20",
       "id": "tests_test_manager_cfg",
-      "community": 15,
+      "community": 17,
       "norm_label": "_cfg()"
     },
     {
@@ -1458,7 +1458,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L101",
       "id": "tests_test_manager_testpoolmanager",
-      "community": 17,
+      "community": 16,
       "norm_label": "testpoolmanager"
     },
     {
@@ -1467,7 +1467,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L103",
       "id": "tests_test_manager_test_simple_construction",
-      "community": 17,
+      "community": 16,
       "norm_label": "test_simple_construction()"
     },
     {
@@ -1476,7 +1476,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L109",
       "id": "tests_test_manager_test_with_vault",
-      "community": 15,
+      "community": 17,
       "norm_label": "test_with_vault()"
     },
     {
@@ -1485,7 +1485,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L117",
       "id": "tests_test_manager_test_connection_context_manager",
-      "community": 17,
+      "community": 16,
       "norm_label": "test_connection_context_manager()"
     },
     {
@@ -1494,7 +1494,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L129",
       "id": "tests_test_manager_test_refresh_without_vault_raises",
-      "community": 17,
+      "community": 16,
       "norm_label": "test_refresh_without_vault_raises()"
     },
     {
@@ -1503,7 +1503,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L136",
       "id": "tests_test_manager_test_refresh_with_vault",
-      "community": 15,
+      "community": 17,
       "norm_label": "test_refresh_with_vault()"
     },
     {
@@ -1512,7 +1512,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L150",
       "id": "tests_test_manager_test_on_refresh_callbacks_fire",
-      "community": 15,
+      "community": 17,
       "norm_label": "test_on_refresh_callbacks_fire()"
     },
     {
@@ -1521,7 +1521,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L162",
       "id": "tests_test_manager_test_close_cancels_timer",
-      "community": 15,
+      "community": 17,
       "norm_label": "test_close_cancels_timer()"
     },
     {
@@ -1530,7 +1530,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L172",
       "id": "tests_test_manager_test_concurrent_refresh_only_one_wins",
-      "community": 15,
+      "community": 17,
       "norm_label": "test_concurrent_refresh_only_one_wins()"
     },
     {
@@ -1539,7 +1539,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L200",
       "id": "tests_test_manager_testconnectionauthretry",
-      "community": 17,
+      "community": 16,
       "norm_label": "testconnectionauthretry"
     },
     {
@@ -1548,7 +1548,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L209",
       "id": "tests_test_manager_test_checkout_auth_error_triggers_rotation",
-      "community": 15,
+      "community": 17,
       "norm_label": "test_checkout_auth_error_triggers_rotation()"
     },
     {
@@ -1557,7 +1557,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L239",
       "id": "tests_test_manager_test_mid_operation_error_not_retried",
-      "community": 15,
+      "community": 17,
       "norm_label": "test_mid_operation_error_not_retried()"
     },
     {
@@ -1566,7 +1566,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L259",
       "id": "tests_test_manager_test_no_double_yield_on_auth_error",
-      "community": 15,
+      "community": 17,
       "norm_label": "test_no_double_yield_on_auth_error()"
     },
     {
@@ -1575,7 +1575,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L296",
       "id": "tests_test_manager_testconnectionauthretry_test_non_auth_checkout_error_propagates",
-      "community": 17,
+      "community": 16,
       "norm_label": ".test_non_auth_checkout_error_propagates()"
     },
     {
@@ -1584,7 +1584,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L311",
       "id": "tests_test_manager_testhelpers",
-      "community": 12,
+      "community": 13,
       "norm_label": "testhelpers"
     },
     {
@@ -1593,7 +1593,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L312",
       "id": "tests_test_manager_testhelpers_test_is_auth_error_true",
-      "community": 12,
+      "community": 13,
       "norm_label": ".test_is_auth_error_true()"
     },
     {
@@ -1602,7 +1602,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L315",
       "id": "tests_test_manager_testhelpers_test_is_auth_error_false",
-      "community": 12,
+      "community": 13,
       "norm_label": ".test_is_auth_error_false()"
     },
     {
@@ -1611,7 +1611,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L318",
       "id": "tests_test_manager_testhelpers_test_drain_pool_calls_close",
-      "community": 12,
+      "community": 13,
       "norm_label": ".test_drain_pool_calls_close()"
     },
     {
@@ -1620,7 +1620,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L323",
       "id": "tests_test_manager_testhelpers_test_drain_pool_handles_timeout",
-      "community": 12,
+      "community": 13,
       "norm_label": ".test_drain_pool_handles_timeout()"
     },
     {
@@ -1629,7 +1629,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L1",
       "id": "tests_test_manager_rationale_1",
-      "community": 15,
+      "community": 17,
       "norm_label": "tests for manager.py \u2014 poolmanager, refreshguard, vaultrenewer."
     },
     {
@@ -1638,7 +1638,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L201",
       "id": "tests_test_manager_rationale_201",
-      "community": 17,
+      "community": 16,
       "norm_label": "regression tests for the auth-retry bug (story 1.1).      the old implementation"
     },
     {
@@ -1674,7 +1674,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L297",
       "id": "tests_test_manager_rationale_297",
-      "community": 17,
+      "community": 16,
       "norm_label": "non-auth checkout errors propagate without rotation attempt."
     },
     {
@@ -2268,7 +2268,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L1",
       "id": "tests_integration_test_security_py",
-      "community": 13,
+      "community": 12,
       "norm_label": "test_security.py"
     },
     {
@@ -2277,7 +2277,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L16",
       "id": "integration_test_security_testrejectunauthorized",
-      "community": 13,
+      "community": 12,
       "norm_label": "testrejectunauthorized"
     },
     {
@@ -2286,7 +2286,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L19",
       "id": "integration_test_security_testrejectunauthorized_test_no_password_rejected",
-      "community": 13,
+      "community": 12,
       "norm_label": ".test_no_password_rejected()"
     },
     {
@@ -2295,7 +2295,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L35",
       "id": "integration_test_security_testrejectunauthorized_test_wrong_password_rejected",
-      "community": 13,
+      "community": 12,
       "norm_label": ".test_wrong_password_rejected()"
     },
     {
@@ -2304,7 +2304,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L51",
       "id": "integration_test_security_testrejectunauthorized_test_correct_password_accepted",
-      "community": 13,
+      "community": 12,
       "norm_label": ".test_correct_password_accepted()"
     },
     {
@@ -2313,7 +2313,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L69",
       "id": "integration_test_security_testonrefreshcallback",
-      "community": 13,
+      "community": 12,
       "norm_label": "testonrefreshcallback"
     },
     {
@@ -2322,7 +2322,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L72",
       "id": "integration_test_security_testonrefreshcallback_test_on_refresh_fires_on_rotation",
-      "community": 13,
+      "community": 12,
       "norm_label": ".test_on_refresh_fires_on_rotation()"
     },
     {
@@ -2331,7 +2331,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L1",
       "id": "integration_test_security_rationale_1",
-      "community": 13,
+      "community": 12,
       "norm_label": "integration tests \u2014 security model verification.  phase 7 (gap 54): vault dev fi"
     },
     {
@@ -2340,7 +2340,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L17",
       "id": "integration_test_security_rationale_17",
-      "community": 13,
+      "community": 12,
       "norm_label": "verify pg_hba.conf rejects unauthorized connections."
     },
     {
@@ -2349,7 +2349,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L20",
       "id": "integration_test_security_rationale_20",
-      "community": 13,
+      "community": 12,
       "norm_label": "connection without password is rejected."
     },
     {
@@ -2358,7 +2358,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L36",
       "id": "integration_test_security_rationale_36",
-      "community": 13,
+      "community": 12,
       "norm_label": "connection with wrong password is rejected."
     },
     {
@@ -2367,7 +2367,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L52",
       "id": "integration_test_security_rationale_52",
-      "community": 13,
+      "community": 12,
       "norm_label": "connection with correct password succeeds (via local socket)."
     },
     {
@@ -2376,7 +2376,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L70",
       "id": "integration_test_security_rationale_70",
-      "community": 13,
+      "community": 12,
       "norm_label": "gap 47 l1: mock-level on_refresh callback test."
     },
     {
@@ -2385,7 +2385,7 @@
       "source_file": "tests/integration/test_security.py",
       "source_location": "L73",
       "id": "integration_test_security_rationale_73",
-      "community": 13,
+      "community": 12,
       "norm_label": "verify on_refresh callbacks fire during credential rotation."
     },
     {
@@ -2799,7 +2799,7 @@
       "source_file": "",
       "source_location": "",
       "id": "exception",
-      "community": 15,
+      "community": 13,
       "norm_label": "exception"
     },
     {
@@ -3429,7 +3429,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L1",
       "id": "src_aethon_schema_driven_postgres_manager_py",
-      "community": 12,
+      "community": 19,
       "norm_label": "manager.py"
     },
     {
@@ -3456,7 +3456,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L46",
       "id": "aethon_schema_driven_postgres_manager_generation",
-      "community": 12,
+      "community": 19,
       "norm_label": "generation()"
     },
     {
@@ -3483,7 +3483,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L81",
       "id": "aethon_schema_driven_postgres_manager_pool",
-      "community": 12,
+      "community": 19,
       "norm_label": "pool()"
     },
     {
@@ -3528,7 +3528,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L118",
       "id": "aethon_schema_driven_postgres_manager_vaultrenewer_cancel_timer",
-      "community": 19,
+      "community": 13,
       "norm_label": ".cancel_timer()"
     },
     {
@@ -3555,7 +3555,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L144",
       "id": "aethon_schema_driven_postgres_manager_poolmanager",
-      "community": 17,
+      "community": 16,
       "norm_label": "poolmanager"
     },
     {
@@ -3582,7 +3582,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L198",
       "id": "aethon_schema_driven_postgres_manager_connection",
-      "community": 12,
+      "community": 19,
       "norm_label": "connection()"
     },
     {
@@ -3600,7 +3600,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L234",
       "id": "aethon_schema_driven_postgres_manager_poolmanager_close",
-      "community": 19,
+      "community": 13,
       "norm_label": ".close()"
     },
     {
@@ -3618,7 +3618,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L267",
       "id": "aethon_schema_driven_postgres_manager_is_auth_error",
-      "community": 12,
+      "community": 19,
       "norm_label": "_is_auth_error()"
     },
     {
@@ -3627,7 +3627,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L273",
       "id": "aethon_schema_driven_postgres_manager_drain_pool",
-      "community": 12,
+      "community": 13,
       "norm_label": "_drain_pool()"
     },
     {
@@ -3636,7 +3636,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L1",
       "id": "aethon_schema_driven_postgres_manager_rationale_1",
-      "community": 12,
+      "community": 19,
       "norm_label": "poolmanager \u2014 credential refresh with concurrent-safety guarantees.  decomposed"
     },
     {
@@ -3708,7 +3708,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L145",
       "id": "aethon_schema_driven_postgres_manager_rationale_145",
-      "community": 17,
+      "community": 16,
       "norm_label": "manages a connection pool with optional credential refresh.      simple usage (n"
     },
     {
@@ -3753,7 +3753,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L235",
       "id": "aethon_schema_driven_postgres_manager_rationale_235",
-      "community": 19,
+      "community": 13,
       "norm_label": "shutdown: cancel timer, close pool."
     },
     {
@@ -3771,7 +3771,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L268",
       "id": "aethon_schema_driven_postgres_manager_rationale_268",
-      "community": 12,
+      "community": 19,
       "norm_label": "check if an exception indicates an authentication failure."
     },
     {
@@ -3780,7 +3780,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L274",
       "id": "aethon_schema_driven_postgres_manager_rationale_274",
-      "community": 12,
+      "community": 13,
       "norm_label": "drain old pool with bounded timeout (gap 60)."
     },
     {
@@ -3789,7 +3789,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L1",
       "id": "changelog_md",
-      "community": 16,
+      "community": 15,
       "norm_label": "changelog.md"
     },
     {
@@ -3798,7 +3798,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L1",
       "id": "schema_driven_changelog_changelog",
-      "community": 16,
+      "community": 15,
       "norm_label": "changelog"
     },
     {
@@ -3807,7 +3807,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L6",
       "id": "schema_driven_changelog_1_0_0_2026_06_14",
-      "community": 16,
+      "community": 15,
       "norm_label": "[1.0.0] - 2026-06-14"
     },
     {
@@ -3816,7 +3816,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L11",
       "id": "schema_driven_changelog_added",
-      "community": 16,
+      "community": 15,
       "norm_label": "added"
     },
     {
@@ -3825,7 +3825,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L29",
       "id": "schema_driven_changelog_changed",
-      "community": 16,
+      "community": 15,
       "norm_label": "changed"
     },
     {
@@ -3834,7 +3834,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L36",
       "id": "schema_driven_changelog_removed",
-      "community": 16,
+      "community": 15,
       "norm_label": "removed"
     },
     {
@@ -3843,7 +3843,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L42",
       "id": "schema_driven_changelog_0_3_0_2026_06",
-      "community": 16,
+      "community": 15,
       "norm_label": "[0.3.0] - 2026-06"
     },
     {
@@ -3852,7 +3852,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L44",
       "id": "schema_driven_changelog_added_44",
-      "community": 16,
+      "community": 15,
       "norm_label": "added"
     },
     {
@@ -3861,7 +3861,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L49",
       "id": "schema_driven_changelog_0_2_0_2026_06",
-      "community": 16,
+      "community": 15,
       "norm_label": "[0.2.0] - 2026-06"
     },
     {
@@ -3870,7 +3870,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L51",
       "id": "schema_driven_changelog_added_51",
-      "community": 16,
+      "community": 15,
       "norm_label": "added"
     },
     {
@@ -3879,7 +3879,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L56",
       "id": "schema_driven_changelog_0_1_0_2026_05",
-      "community": 16,
+      "community": 15,
       "norm_label": "[0.1.0] - 2026-05"
     },
     {
@@ -3888,7 +3888,7 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L58",
       "id": "schema_driven_changelog_added_58",
-      "community": 16,
+      "community": 15,
       "norm_label": "added"
     },
     {
@@ -4148,7 +4148,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L143",
-      "community": 17,
+      "community": 16,
       "norm_label": "manages a connection pool with optional credential refresh.      simple usage (n",
       "id": "aethon_schema_driven_postgres_manager_rationale_143"
     },
@@ -4193,7 +4193,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L219",
-      "community": 19,
+      "community": 13,
       "norm_label": "shutdown: cancel timer, close pool.",
       "id": "aethon_schema_driven_postgres_manager_rationale_219"
     },
@@ -4211,7 +4211,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L252",
-      "community": 12,
+      "community": 19,
       "norm_label": "check if an exception indicates an authentication failure.",
       "id": "aethon_schema_driven_postgres_manager_rationale_252"
     },
@@ -4220,7 +4220,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L258",
-      "community": 12,
+      "community": 13,
       "norm_label": "drain old pool with bounded timeout (gap 60).",
       "id": "aethon_schema_driven_postgres_manager_rationale_258"
     },
@@ -12607,5 +12607,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "21071984bd68d60bd4c02d327a96df357c32e105"
+  "built_at_commit": "81f4d19be27ed6692297e01f5d46a4fab4989ffb"
 }
