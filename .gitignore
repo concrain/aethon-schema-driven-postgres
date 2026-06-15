@@ -5,3 +5,14 @@ dist/
 .pixi/
 .coverage
 .pytest_cache/
+
+# --- aethon shared ignores (status-noise) ---
+build/
+*.egg-info/
+.coverage
+__pycache__/
+.pytest_cache/
+graphify-out/cache/
+graphify-out/.rebuild.lock
+graphify-out/.graphify_*
+# (GRAPH_REPORT.md / graph.json / graph.html stay tracked — §20)
