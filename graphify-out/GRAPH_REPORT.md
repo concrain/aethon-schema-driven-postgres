@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `81f4d19b`
+- Built from commit: `adb2097b`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -111,11 +111,11 @@ Nodes (12): _cfg(), _make_pool_and_table(), Tests for ABC + PoolManager wiring (
 
 ### Community 9 - "Community 9"
 Cohesion: 0.17
-Nodes (8): Simple constructor for non-Vault usage (Gap 61)., Simple constructor for non-Vault usage (Gap 61)., Generation counter + lock for concurrent-safe pool swap (Gap 43/50).      Lock w, Generation counter + lock for concurrent-safe pool swap (Gap 43/50).      Lock w, Set initial pool (called once at construction)., Set initial pool (called once at construction)., RefreshGuard, TestRefreshGuard
+Nodes (9): Schedule renewal at 2/3 of TTL (Gap 30: opt-in)., Schedule renewal at 2/3 of TTL (Gap 30: opt-in)., Attempt renewal; fall back to full rotation., Attempt renewal; fall back to full rotation., Vault lease renewal before full credential rotation (Gap 48).      Timer is opt-, Vault lease renewal before full credential rotation (Gap 48).      Timer is opt-, VaultRenewer, with_vault() (+1 more)
 
 ### Community 10 - "Community 10"
 Cohesion: 0.17
-Nodes (9): Schedule renewal at 2/3 of TTL (Gap 30: opt-in)., Schedule renewal at 2/3 of TTL (Gap 30: opt-in)., Attempt renewal; fall back to full rotation., Attempt renewal; fall back to full rotation., Vault lease renewal before full credential rotation (Gap 48).      Timer is opt-, Vault lease renewal before full credential rotation (Gap 48).      Timer is opt-, VaultRenewer, with_vault() (+1 more)
+Nodes (8): Simple constructor for non-Vault usage (Gap 61)., Simple constructor for non-Vault usage (Gap 61)., Generation counter + lock for concurrent-safe pool swap (Gap 43/50).      Lock w, Generation counter + lock for concurrent-safe pool swap (Gap 43/50).      Lock w, Set initial pool (called once at construction)., Set initial pool (called once at construction)., RefreshGuard, TestRefreshGuard
 
 ### Community 11 - "Community 11"
 Cohesion: 0.18

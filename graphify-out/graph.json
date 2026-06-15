@@ -1350,7 +1350,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L24",
       "id": "tests_test_manager_testrefreshguard",
-      "community": 9,
+      "community": 10,
       "norm_label": "testrefreshguard"
     },
     {
@@ -1359,7 +1359,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L25",
       "id": "tests_test_manager_testrefreshguard_test_initial_generation_zero",
-      "community": 9,
+      "community": 10,
       "norm_label": ".test_initial_generation_zero()"
     },
     {
@@ -1368,7 +1368,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L29",
       "id": "tests_test_manager_testrefreshguard_test_set_pool",
-      "community": 9,
+      "community": 10,
       "norm_label": ".test_set_pool()"
     },
     {
@@ -1377,7 +1377,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L35",
       "id": "tests_test_manager_testrefreshguard_test_try_refresh_increments_generation",
-      "community": 9,
+      "community": 10,
       "norm_label": ".test_try_refresh_increments_generation()"
     },
     {
@@ -1386,7 +1386,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L44",
       "id": "tests_test_manager_testrefreshguard_test_try_refresh_stale_generation_returns_none",
-      "community": 9,
+      "community": 10,
       "norm_label": ".test_try_refresh_stale_generation_returns_none()"
     },
     {
@@ -1395,7 +1395,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L53",
       "id": "tests_test_manager_testrefreshguard_test_callbacks_fire_during_refresh",
-      "community": 9,
+      "community": 10,
       "norm_label": ".test_callbacks_fire_during_refresh()"
     },
     {
@@ -1404,7 +1404,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L60",
       "id": "tests_test_manager_testrefreshguard_test_callback_exception_doesnt_abort",
-      "community": 9,
+      "community": 10,
       "norm_label": ".test_callback_exception_doesnt_abort()"
     },
     {
@@ -1413,7 +1413,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L72",
       "id": "tests_test_manager_testvaultrenewer",
-      "community": 10,
+      "community": 9,
       "norm_label": "testvaultrenewer"
     },
     {
@@ -1422,7 +1422,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L73",
       "id": "tests_test_manager_testvaultrenewer_test_get_new_credentials",
-      "community": 10,
+      "community": 9,
       "norm_label": ".test_get_new_credentials()"
     },
     {
@@ -1431,7 +1431,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L81",
       "id": "tests_test_manager_testvaultrenewer_test_set_lease",
-      "community": 10,
+      "community": 9,
       "norm_label": ".test_set_lease()"
     },
     {
@@ -1440,7 +1440,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L87",
       "id": "tests_test_manager_testvaultrenewer_test_cancel_timer_no_timer",
-      "community": 10,
+      "community": 9,
       "norm_label": ".test_cancel_timer_no_timer()"
     },
     {
@@ -1449,7 +1449,7 @@
       "source_file": "tests/test_manager.py",
       "source_location": "L91",
       "id": "tests_test_manager_testvaultrenewer_test_timer_fires",
-      "community": 10,
+      "community": 9,
       "norm_label": ".test_timer_fires()"
     },
     {
@@ -3438,7 +3438,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L35",
       "id": "aethon_schema_driven_postgres_manager_refreshguard",
-      "community": 9,
+      "community": 10,
       "norm_label": "refreshguard"
     },
     {
@@ -3447,7 +3447,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L41",
       "id": "aethon_schema_driven_postgres_manager_refreshguard_init",
-      "community": 9,
+      "community": 10,
       "norm_label": ".__init__()"
     },
     {
@@ -3474,7 +3474,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L75",
       "id": "aethon_schema_driven_postgres_manager_refreshguard_set_pool",
-      "community": 9,
+      "community": 10,
       "norm_label": ".set_pool()"
     },
     {
@@ -3492,7 +3492,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L85",
       "id": "aethon_schema_driven_postgres_manager_vaultrenewer",
-      "community": 10,
+      "community": 9,
       "norm_label": "vaultrenewer"
     },
     {
@@ -3501,7 +3501,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L92",
       "id": "aethon_schema_driven_postgres_manager_vaultrenewer_init",
-      "community": 10,
+      "community": 9,
       "norm_label": ".__init__()"
     },
     {
@@ -3510,7 +3510,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L104",
       "id": "aethon_schema_driven_postgres_manager_vaultrenewer_set_lease",
-      "community": 10,
+      "community": 9,
       "norm_label": ".set_lease()"
     },
     {
@@ -3519,7 +3519,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L108",
       "id": "aethon_schema_driven_postgres_manager_vaultrenewer_start_timer",
-      "community": 10,
+      "community": 9,
       "norm_label": ".start_timer()"
     },
     {
@@ -3537,7 +3537,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L123",
       "id": "aethon_schema_driven_postgres_manager_vaultrenewer_on_timer",
-      "community": 10,
+      "community": 9,
       "norm_label": "._on_timer()"
     },
     {
@@ -3564,7 +3564,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L154",
       "id": "aethon_schema_driven_postgres_manager_poolmanager_init",
-      "community": 9,
+      "community": 10,
       "norm_label": ".__init__()"
     },
     {
@@ -3573,7 +3573,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L162",
       "id": "aethon_schema_driven_postgres_manager_with_vault",
-      "community": 10,
+      "community": 9,
       "norm_label": "with_vault()"
     },
     {
@@ -3645,7 +3645,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L36",
       "id": "aethon_schema_driven_postgres_manager_rationale_36",
-      "community": 9,
+      "community": 10,
       "norm_label": "generation counter + lock for concurrent-safe pool swap (gap 43/50).      lock w"
     },
     {
@@ -3663,7 +3663,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L76",
       "id": "aethon_schema_driven_postgres_manager_rationale_76",
-      "community": 9,
+      "community": 10,
       "norm_label": "set initial pool (called once at construction)."
     },
     {
@@ -3672,7 +3672,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L86",
       "id": "aethon_schema_driven_postgres_manager_rationale_86",
-      "community": 10,
+      "community": 9,
       "norm_label": "vault lease renewal before full credential rotation (gap 48).      timer is opt-"
     },
     {
@@ -3681,7 +3681,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L109",
       "id": "aethon_schema_driven_postgres_manager_rationale_109",
-      "community": 10,
+      "community": 9,
       "norm_label": "schedule renewal at 2/3 of ttl (gap 30: opt-in)."
     },
     {
@@ -3690,7 +3690,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L124",
       "id": "aethon_schema_driven_postgres_manager_rationale_124",
-      "community": 10,
+      "community": 9,
       "norm_label": "attempt renewal; fall back to full rotation."
     },
     {
@@ -3717,7 +3717,7 @@
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L155",
       "id": "aethon_schema_driven_postgres_manager_rationale_155",
-      "community": 9,
+      "community": 10,
       "norm_label": "simple constructor for non-vault usage (gap 61)."
     },
     {
@@ -4085,7 +4085,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L34",
-      "community": 9,
+      "community": 10,
       "norm_label": "generation counter + lock for concurrent-safe pool swap (gap 43/50).      lock w",
       "id": "aethon_schema_driven_postgres_manager_rationale_34"
     },
@@ -4103,7 +4103,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L74",
-      "community": 9,
+      "community": 10,
       "norm_label": "set initial pool (called once at construction).",
       "id": "aethon_schema_driven_postgres_manager_rationale_74"
     },
@@ -4112,7 +4112,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L84",
-      "community": 10,
+      "community": 9,
       "norm_label": "vault lease renewal before full credential rotation (gap 48).      timer is opt-",
       "id": "aethon_schema_driven_postgres_manager_rationale_84"
     },
@@ -4121,7 +4121,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L107",
-      "community": 10,
+      "community": 9,
       "norm_label": "schedule renewal at 2/3 of ttl (gap 30: opt-in).",
       "id": "aethon_schema_driven_postgres_manager_rationale_107"
     },
@@ -4130,7 +4130,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L122",
-      "community": 10,
+      "community": 9,
       "norm_label": "attempt renewal; fall back to full rotation.",
       "id": "aethon_schema_driven_postgres_manager_rationale_122"
     },
@@ -4157,7 +4157,7 @@
       "file_type": "rationale",
       "source_file": "src/aethon_schema_driven_postgres/manager.py",
       "source_location": "L153",
-      "community": 9,
+      "community": 10,
       "norm_label": "simple constructor for non-vault usage (gap 61).",
       "id": "aethon_schema_driven_postgres_manager_rationale_153"
     },
@@ -12607,5 +12607,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "81f4d19be27ed6692297e01f5d46a4fab4989ffb"
+  "built_at_commit": "adb2097bed74e7181be6f6345aa95b36e7c69c43"
 }
