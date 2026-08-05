@@ -1,3 +1,9 @@
+---
+module: infra/db/schema-driven
+type: subsystem
+owner: god-node
+---
+
 # aethon-schema-driven-postgres
 
 Schema-driven Postgres connection, migration, and query library built on psycopg3.
