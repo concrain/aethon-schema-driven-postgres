@@ -2,6 +2,8 @@
 module: infra/db/schema-driven
 type: subsystem
 owner: god-node
+depends: [infra/db/postgres]
+last-verified: 2026-08-06
 ---
 
 # aethon-schema-driven-postgres
@@ -208,4 +210,4 @@ Dependency graph: `graphify-out/GRAPH_REPORT.md`
 
 - ADR-038 -- Schema-driven DB tables (`brain/architecture/decisions/ADR-038-schema-driven-db-tables.md`)
 - ADR-024 -- Package distribution model
-- Section 22 SSOT -- second-consumer extraction rule
+- §22 SSOT -- second-consumer extraction rule
