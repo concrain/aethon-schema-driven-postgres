@@ -3,6 +3,7 @@ module: infra/db/schema-driven
 type: subsystem
 owner: god-node
 depends: [infra/db/postgres]
+consumers: [infra/sidecar/chassis]
 last-verified: 2026-08-06
 ---
 
@@ -137,6 +138,12 @@ graph LR
 
     Q -->|parameterized SQL| DB[Postgres]
     POOL -->|connections| DB
+
+    subgraph Healthcheck
+        HC[healthcheck] -->|SELECT 1| DB
+        HC -->|get_connection| PM
+        HC -->|pool stats| POOL
+    end
 ```
 
 ### Key design decisions
