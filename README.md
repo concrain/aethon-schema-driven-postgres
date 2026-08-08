@@ -218,3 +218,6 @@ Dependency graph: `graphify-out/GRAPH_REPORT.md`
 - ADR-038 -- Schema-driven DB tables (`brain/architecture/decisions/ADR-038-schema-driven-db-tables.md`)
 - ADR-024 -- Package distribution model
 - §22 SSOT -- second-consumer extraction rule
+
+
+Last verified: 2026-08-08
