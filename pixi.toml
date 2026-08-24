@@ -20,7 +20,7 @@ testcontainers = ">=4"
 hatchling = ">=1.25"
 
 [feature.dev.tasks]
-test = "pytest tests/ -v --cov=aethon_schema_driven_postgres --cov-report=term-missing --cov-fail-under=95 -m 'not integration'"
+test = "pytest tests/ -v --cov=aethon_schema_driven_postgres --cov-report=term-missing --cov-report=json --cov-fail-under=95 -m 'not integration'"
 test-integration = "pytest tests/integration/ -v -m integration"
 lint = "ruff check src/"
 typecheck = "pyright src/"
