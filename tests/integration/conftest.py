@@ -46,7 +46,7 @@ def vault_dev_server():
     token = "test-root-token"
     addr = "http://127.0.0.1:18200"
 
-    proc = subprocess.Popen(
+    proc = subprocess.Popen(  # deliberate-suppress: long-running dev server, managed by fixture
         [
             "vault", "server", "-dev",
             "-dev-root-token-id", token,
@@ -59,7 +59,7 @@ def vault_dev_server():
     # Wait for server to be ready
     for _ in range(30):
         try:
-            result = subprocess.run(
+            result = subprocess.run(  # deliberate-suppress: returncode checked explicitly
                 ["vault", "status"],
                 env={**os.environ, "VAULT_ADDR": addr, "VAULT_TOKEN": token},
                 capture_output=True,
@@ -94,13 +94,13 @@ def pg17_container():
     port = 15433
 
     # Remove stale container if exists
-    subprocess.run(
+    subprocess.run(  # deliberate-suppress: best-effort stale container removal
         ["docker", "rm", "-f", container_name],
         capture_output=True,
     )
 
     # Start container (no TLS for unit integration — TLS tested separately)
-    subprocess.run(
+    subprocess.run(  # deliberate-suppress: check=True raises CalledProcessError
         [
             "docker", "run", "-d",
             "--name", container_name,
@@ -118,7 +118,7 @@ def pg17_container():
 
     # Wait for ready
     for _ in range(30):
-        result = subprocess.run(
+        result = subprocess.run(  # deliberate-suppress: returncode checked explicitly
             ["docker", "exec", container_name, "pg_isready", "-U", "postgres"],
             capture_output=True,
         )
@@ -126,9 +126,9 @@ def pg17_container():
             break
         time.sleep(0.5)
     else:
-        subprocess.run(["docker", "rm", "-f", container_name], capture_output=True)
+        subprocess.run(["docker", "rm", "-f", container_name], capture_output=True)  # deliberate-suppress: best-effort cleanup before fail
         pytest.fail("PG17 container failed to start")
 
     yield "127.0.0.1", port, password
 
-    subprocess.run(["docker", "rm", "-f", container_name], capture_output=True)
+    subprocess.run(["docker", "rm", "-f", container_name], capture_output=True)  # deliberate-suppress: best-effort fixture teardown

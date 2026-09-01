@@ -19,7 +19,7 @@ class TestRejectUnauthorized:
     def test_no_password_rejected(self, pg17_container):
         """Connection without password is rejected."""
         host, port, _ = pg17_container
-        result = subprocess.run(
+        result = subprocess.run(  # deliberate-suppress: returncode asserted below
             [
                 "docker", "exec", "aethon-pg17-integration-test",
                 "psql", "-h", "127.0.0.1", "-U", "postgres",
@@ -35,7 +35,7 @@ class TestRejectUnauthorized:
     def test_wrong_password_rejected(self, pg17_container):
         """Connection with wrong password is rejected."""
         host, port, _ = pg17_container
-        result = subprocess.run(
+        result = subprocess.run(  # deliberate-suppress: returncode asserted below
             [
                 "docker", "exec",
                 "-e", "PGPASSWORD=wrong_password",
@@ -51,7 +51,7 @@ class TestRejectUnauthorized:
     def test_correct_password_accepted(self, pg17_container):
         """Connection with correct password succeeds (via local socket)."""
         _, _, password = pg17_container
-        result = subprocess.run(
+        result = subprocess.run(  # deliberate-suppress: returncode asserted below
             [
                 "docker", "exec",
                 "-e", f"PGPASSWORD={password}",
