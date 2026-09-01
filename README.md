@@ -5,7 +5,7 @@ owner: god-node
 depends: [infra/db/postgres]
 consumers: [infra/sidecar/chassis]
 related: [brain:rule:test-coverage-gates, brain:rule:pinned-runtimes]
-last-verified: 2026-08-24T17:40:14Z
+last-verified: 2026-09-01T01:10:19Z
 ---
 
 # aethon-schema-driven-postgres
