@@ -46,9 +46,8 @@ class TestStartup:
         assert cb in pm._on_refresh
 
     @patch("aethon_schema_driven_postgres.lifecycle.create_pool")
-    @patch("aethon_schema_driven_postgres.lifecycle.time")
-    def test_retry_with_backoff(self, mock_time, mock_create):
-        mock_time.sleep = MagicMock()
+    @patch("time.sleep")
+    def test_retry_with_backoff(self, mock_sleep, mock_create):
         mock_create.side_effect = [
             ConnectionError("fail1"),
             ConnectionError("fail2"),
@@ -56,12 +55,11 @@ class TestStartup:
         ]
         pm = startup(_cfg(), max_retries=3)
         assert mock_create.call_count == 3
-        assert mock_time.sleep.call_count == 2
+        assert mock_sleep.call_count == 2
 
     @patch("aethon_schema_driven_postgres.lifecycle.create_pool")
-    @patch("aethon_schema_driven_postgres.lifecycle.time")
-    def test_all_retries_exhausted_raises(self, mock_time, mock_create):
-        mock_time.sleep = MagicMock()
+    @patch("time.sleep")
+    def test_all_retries_exhausted_raises(self, mock_sleep, mock_create):
         mock_create.side_effect = ConnectionError("always fails")
         with pytest.raises(PoolCreationError, match="failed after 3 attempts"):
             startup(_cfg(), max_retries=3)

@@ -11,10 +11,11 @@ from __future__ import annotations
 
 import logging
 import os
-import time
 from collections.abc import Callable
 from pathlib import Path
 from typing import Any
+
+from aethon_resilience import AllAttemptsFailedError, RetryPolicy, retry_sync
 
 from aethon_schema_driven_postgres.exceptions import PoolCreationError
 from aethon_schema_driven_postgres.manager import PoolManager
@@ -87,24 +88,16 @@ def shutdown(pool_manager: PoolManager) -> None:
 
 
 def _create_pool_with_retry(config: PoolConfig, max_retries: int) -> Any:
-    """Create pool with exponential backoff (Gap 51)."""
-    delay = _BASE_DELAY_S
-    last_error: Exception | None = None
-
-    for attempt in range(1, max_retries + 1):
-        try:
-            return create_pool(config)
-        except Exception as exc:
-            last_error = exc
-            if attempt == max_retries:
-                break
-            logger.warning(
-                "create_pool attempt %d/%d failed: %s — retrying in %.1fs",
-                attempt, max_retries, exc, delay,
-            )
-            time.sleep(delay)
-            delay = min(delay * 2, _MAX_DELAY_S)
-
-    raise PoolCreationError(
-        f"create_pool failed after {max_retries} attempts: {last_error}"
-    ) from last_error
+    """Create pool with exponential backoff via retry_sync (Gap 51)."""
+    policy = RetryPolicy(
+        max_attempts=max_retries,
+        wait_seconds=_BASE_DELAY_S,
+        wait_max_seconds=_MAX_DELAY_S,
+    )
+    try:
+        result = retry_sync(create_pool, config, policy=policy)
+        return result.value
+    except AllAttemptsFailedError as exc:
+        raise PoolCreationError(
+            f"create_pool failed after {max_retries} attempts: {exc}"
+        ) from exc
