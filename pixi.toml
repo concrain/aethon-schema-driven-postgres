@@ -11,6 +11,8 @@ aethon-schema-driven-postgres = { path = ".", editable = true }
 psycopg = { version = ">=3.1", extras = ["binary", "pool"] }
 redis = ">=5.0"
 aethon-resilience = { path = "../../sidecar/resilience", editable = true }
+build = "==1.5.0"
+twine = "==6.2.0"
 
 [feature.dev.pypi-dependencies]
 pytest = ">=8"
