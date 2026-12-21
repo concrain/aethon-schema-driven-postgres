@@ -4,7 +4,7 @@ type: subsystem
 owner: god-node
 depends: [infra/db/postgres]
 consumers: [infra/sidecar/chassis]
-related: [brain:rule:test-coverage-gates, brain:rule:pinned-runtimes]
+related: [rules:rule:test-coverage-gates, rules:rule:pinned-runtimes]
 last-verified: 2026-09-14T04:09:58Z
 ---
 
