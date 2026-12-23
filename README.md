@@ -222,3 +222,7 @@ Dependency graph: `graphify-out/GRAPH_REPORT.md`
 
 
 Last verified: 2026-08-08
+
+## License
+
+MIT. See [LICENSE](LICENSE).

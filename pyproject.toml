@@ -1,4 +1,5 @@
 [project]
+license = "MIT"
 name = "aethon-schema-driven-postgres"
 version = "1.0.1"
 description = "Schema-driven Postgres connection, migration, and query library (psycopg3)"
